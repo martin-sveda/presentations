@@ -7,7 +7,7 @@
   },
   "scripts": {
     "build": "pnpm run packages:build-base",
-    "cleanup:dist": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+    "cleanup:dist": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true, maxRetries: 5, retryDelay: 100 })\"",
     "packages:build": "pnpm -r --filter './packages/*' run build",
     "packages:build-base": "pnpm run cleanup:dist && pnpm -r --filter './packages/*' run build-base && pnpm -r --workspace-concurrency=1 --filter './packages/*' run export-pdf && node scripts/generate-index.mjs",
     "preview": "vite preview --base /presentations/",

@@ -29,8 +29,6 @@ hideWatermark: true
 <div mt-8 text-sm opacity-60>
   Closing the gap between management enthusiasm, impressive individual experiments, and actual engineering-team adoption.
 </div>
-
-
 </div>
 
 
@@ -81,7 +79,7 @@ Tech stack:
 - C/C++ in FW dev; Python and C# in test automation
 - CI/CD and HILs
 
-Typial learning curve in this complex environment is 1-2 years before a senior developer become really productive.
+Typial learning curve in this complex environment is approx 1 year before a senior developer become really productive.
 
 </div>
 
@@ -945,55 +943,77 @@ glowSeed: 130
 
 # From learning AI to delivering better work
 
-<div mt-7 grid grid-cols-3 items-center text-center>
-  <div px-3 py-4 rounded-xl border="1 solid emerald-500/40" bg="emerald-800/20">
-    <div i-carbon:idea mx-auto text-3xl text-emerald-300 />
-    <div mt-2 font-bold text-lg>AI skills</div>
-    <div text-sm opacity-75>Training, sharing, feedback</div>
-  </div>
-  <div relative>
-    <div absolute inset-0 flex items-center justify-center gap-2 aria-hidden="true" :class="{ 'opacity-0': $clicks >= 1 }">
-      <div flex-1 border="t dashed white/25" />
-      <span text="xs white/65" tracking-wide uppercase>The missing link</span>
-      <div flex-1 border="t dashed white/25" />
-    </div>
-    <div v-click="1" flex items-center>
-      <div w-6 h-px bg-cyan-400 shrink-0 />
-      <div flex-1 px-2 py-3 rounded-xl border="1 solid cyan-400/80" bg="cyan-900/45" class="shadow-[0_0_24px_rgba(34,211,238,0.25)]">
-        <div text-xs uppercase tracking-wide text-cyan-200>What we started trying</div>
-        <div mt-1 font-bold text-lg>Project managers + team</div>
-        <div text-sm text-cyan-100>Agree what should improve</div>
+<div mt-12 grid h-62 items-center style="grid-template-columns: minmax(0, 1fr) 72px minmax(0, 1.18fr) 96px minmax(0, 1.12fr)">
+  <div grid grid-rows-2 h-full items-center>
+    <div flex items-center gap-3>
+      <div flex items-center justify-center w-11 h-11 shrink-0 rounded-xl bg="teal-500/25" text-teal-200>
+        <div i-carbon:idea text-2xl />
       </div>
-      <div w-6 h-px bg-cyan-400 shrink-0 relative>
-        <div i-carbon:chevron-right absolute right-0 top="-2" text-cyan-300 />
+      <div>
+        <div text-lg font-bold text-teal-200>What AI can do</div>
+        <div text-sm opacity-80>Capabilities and limits</div>
+      </div>
+    </div>
+    <div flex items-center gap-3>
+      <div flex items-center justify-center w-11 h-11 shrink-0 rounded-xl bg="orange-500/25" text-orange-200>
+        <div i-carbon:flag text-2xl />
+      </div>
+      <div>
+        <div text-lg font-bold text-orange-200>Real project pain points</div>
+        <div text-sm opacity-80>Actual tasks and priorities</div>
       </div>
     </div>
   </div>
-  <div px-3 py-4 rounded-xl border="1 solid violet-400/45" bg="violet-800/20">
-    <div i-carbon:flag mx-auto text-3xl text-violet-300 />
-    <div mt-2 font-bold text-lg>Project outcomes</div>
-    <div text-sm opacity-75>Check whether it improved</div>
+
+  <svg v-click="1" class="h-full w-full" viewBox="0 0 72 248" aria-hidden="true" fill="none" stroke-width="2.5">
+    <path d="M4 62 H17 C41 62 37 124 65 124 H72" stroke="#2dd4bf" />
+    <path d="M4 186 H17 C41 186 37 124 65 124 H72" stroke="#fb923c" />
+    <circle cx="4" cy="62" r="3.5" fill="#2dd4bf" />
+    <circle cx="4" cy="186" r="3.5" fill="#fb923c" />
+  </svg>
+
+  <div v-click="1" rounded-2xl border="1 solid violet-300/65" px-3 py-6 text-center class="bg-gradient-to-br from-violet-700 to-indigo-950 shadow-[0_0_34px_rgba(139,92,246,0.4)]">
+    <div i-carbon:3rd-party-connected mx-auto text-3xl text-violet-100 />
+    <div mt-2 text-2xl leading-tight font-bold>Project managers</div>
+    <div mt-2 text-sm text-violet-100>Pick the right work.<br />Set expectations with the team.</div>
+  </div>
+
+  <svg v-click="2" class="h-full w-full" viewBox="0 0 96 248" aria-hidden="true" fill="none" stroke-width="2.5">
+    <path d="M0 124 H17 C44 124 48 31 85 31 H92" stroke="#fbbf24" />
+    <path d="M0 124 H17 C44 124 48 93 85 93 H92" stroke="#34d399" />
+    <path d="M0 124 H17 C44 124 48 155 85 155 H92" stroke="#38bdf8" />
+    <path d="M0 124 H17 C44 124 48 217 85 217 H92" stroke="#f472b6" />
+    <path d="M0 124 H17" stroke="#c4b5fd" />
+    <circle cx="17" cy="124" r="4" fill="#c4b5fd" />
+    <circle cx="92" cy="31" r="3.5" fill="#fbbf24" />
+    <circle cx="92" cy="93" r="3.5" fill="#34d399" />
+    <circle cx="92" cy="155" r="3.5" fill="#38bdf8" />
+    <circle cx="92" cy="217" r="3.5" fill="#f472b6" />
+  </svg>
+
+  <div v-click="2" relative pl-3 grid grid-rows-4 h-full items-center>
+    <div absolute bottom-full left-3 mb-1 text-xs uppercase tracking-wide text-violet-200>What could improve?</div>
+    <div flex items-center gap-3 text-amber-200>
+      <span i-carbon:timer shrink-0 text-2xl />
+      <span text-lg font-bold>Faster turnaround</span>
+    </div>
+    <div flex items-center gap-3 text-emerald-200>
+      <span i-carbon:list-checked shrink-0 text-2xl />
+      <span text-lg font-bold>Stronger verification</span>
+    </div>
+    <div flex items-center gap-3 text-sky-200>
+      <span i-carbon:idea shrink-0 text-2xl />
+      <span text-lg font-bold>More viable designs</span>
+    </div>
+    <div flex items-center gap-3 text-pink-200>
+      <span i-carbon:compare shrink-0 text-2xl />
+      <span text-lg font-bold>Clearer trade-offs</span>
+    </div>
   </div>
 </div>
 
-<div v-click="2" mt-6 mx-auto max-w-180>
-  <div mb-2 text-xs uppercase tracking-wide text-cyan-200>Illustrative example · Make the next step clear</div>
-  <div grid grid-cols-12 items-center gap-3 text-sm leading-snug>
-    <div col-span-4 self-stretch px-3 py-2 rounded-lg border="1 solid white/15" bg="white/5">
-      <div flex items-center gap-2 mb-1 font-bold><span i-carbon:document /> Meeting notes</div>
-      <div opacity-75>“Look into slow startup.”</div>
-    </div>
-    <div i-carbon:arrow-right mx-auto text-2xl text-cyan-300 />
-    <div col-span-7 px-3 py-2 rounded-lg border="1 solid cyan-400/40" bg="cyan-900/25">
-      <div flex items-center gap-2 mb-1 font-bold><span i-carbon:list-checked /> Backlog item</div>
-      <div>Measure startup time on the test device.</div>
-      <div text-cyan-200>Done when the baseline and slowest step are recorded.</div>
-    </div>
-  </div>
-</div>
-
-<PromptBubble v-click="3" label="Takeaway" mt-3>
-Set the outcome together. Let the team choose the method.
+<PromptBubble v-click="3" label="Takeaway" color="violet" mt-6>
+Set expectations for the work, not for how often people use AI.
 </PromptBubble>
 
 <!--
@@ -1002,11 +1022,12 @@ sharing, and feedback. We still needed to connect those skills to project needs.
 When we discussed a shared code-review agent, we found ourselves asking whether
 the same rules made sense for every task.
 
-We started exploring the link with project managers: pick a real priority, not
-a request to “use AI,” and agree with the team on what better looks like and how
-to check it. We began with their own work: could AI help turn meeting notes into
-backlog items the team could act on? The startup example illustrates the idea;
-it isn't a reported project result.
+Project managers know the real tasks, priorities, and pain points. When they
+understand what AI can and cannot do, they can identify work worth trying it on
+and set clearer expectations with the team: faster turnaround, stronger
+verification, more viable design options, or clearer comparisons. Agree on what
+would count as an improvement and how to check it. These are targets to test,
+not gains to assume. The team still chooses the method and owns the quality.
 -->
 
 
@@ -1707,4 +1728,77 @@ hideWatermark: true
   -->
 </div>
 
+---
+hideWatermark: true
+---
+
+# Simplified color palette
+
+<div text-sm opacity-70 mt--5 mb-4>
+Siemens and status colors stay. Accent utilities use five families with one shade per role.
+</div>
+
+<div grid grid-cols-2 gap-3 text-xs>
+  <section rounded-xl border="1 solid white/15" bg="white/5" p-3>
+    <div mb-2 text-sm font-bold uppercase tracking-wide opacity-70>Siemens colors</div>
+    <div grid grid-cols-2 gap-2>
+      <div rounded-md px-2 py-1 text-white style="background:#000028"><div>Deep blue</div><div opacity-70>#000028</div></div>
+      <div rounded-md px-2 py-1 text-white style="background:#009999"><div>Petrol</div><div opacity-70>#009999</div></div>
+      <div rounded-md px-2 py-1 text-white style="background:#00716f"><div>Dark petrol</div><div opacity-70>#00716f</div></div>
+      <div rounded-md px-2 py-1 text-white style="background:#00cccc"><div>Bright petrol</div><div opacity-70>#00cccc</div></div>
+      <div rounded-md px-2 py-1 text-black style="background:#00ffb9"><div>Bright green</div><div opacity-70>#00ffb9</div></div>
+      <div rounded-md px-2 py-1 text-black style="background:#ffd732"><div>Yellow</div><div opacity-70>#ffd732</div></div>
+    </div>
+    <div mt-3 mb-2 text-sm font-bold uppercase tracking-wide opacity-70>Status colors</div>
+    <div grid grid-cols-2 gap-2>
+      <div rounded-md px-2 py-1 text-white style="background:#0f8f67"><div>Good</div><div opacity-70>#0f8f67</div></div>
+      <div rounded-md px-2 py-1 text-white style="background:#b76100"><div>Warn</div><div opacity-70>#b76100</div></div>
+      <div rounded-md px-2 py-1 text-white style="background:#c6283b"><div>Bad</div><div opacity-70>#c6283b</div></div>
+      <div rounded-md px-2 py-1 text-white style="background:#1f6feb"><div>Info</div><div opacity-70>#1f6feb</div></div>
+    </div>
+    <div mt-3 mb-2 text-sm font-bold uppercase tracking-wide opacity-70>Neutrals</div>
+    <div grid grid-cols-3 gap-2>
+      <div rounded-md bg-black px-2 py-2>Black</div>
+      <div rounded-md bg-white px-2 py-2 text-black>White</div>
+      <div rounded-md border="2 solid white/10" bg-black px-2 py-2>Image edge · white/10</div>
+    </div>
+    <div mt-2 text-xs>
+      <span text="white/70">Subtitle: white/70 (#ffffffb3, about #b3b3b3)</span>
+      <span opacity-60> · Image edge: white/10</span>
+    </div>
+  </section>
+
+  <section rounded-xl border="1 solid white/15" bg="white/5" p-3>
+    <div mb-2 text-sm font-bold uppercase tracking-wide opacity-70>Accent utilities</div>
+    <div grid grid-cols-4 gap-2 text-xs opacity-70>
+      <div></div>
+      <div>Text · 300</div>
+      <div>Border · 500</div>
+      <div>Fill · 800/20</div>
+    </div>
+    <div grid grid-cols-4 gap-2 mt-1>
+      <div flex items-center font-bold>Violet</div>
+      <div rounded-md px-2 py-3 text="#c4b5fd" style="background:#000028;color:#c4b5fd">#c4b5fd</div>
+      <div rounded-md px-2 py-3 style="background:#000028;border:2px solid #8b5cf6">#8b5cf6</div>
+      <div rounded-md px-2 py-3 text-white style="background:rgba(91,33,182,0.2)">#5b21b6</div>
+      <div flex items-center font-bold>Amber</div>
+      <div rounded-md px-2 py-3 text="#fcd34d" style="background:#000028;color:#fcd34d">#fcd34d</div>
+      <div rounded-md px-2 py-3 style="background:#000028;border:2px solid #f59e0b">#f59e0b</div>
+      <div rounded-md px-2 py-3 text-white style="background:rgba(146,64,14,0.2)">#92400e</div>
+      <div flex items-center font-bold>Emerald</div>
+      <div rounded-md px-2 py-3 text="#6ee7b7" style="background:#000028;color:#6ee7b7">#6ee7b7</div>
+      <div rounded-md px-2 py-3 style="background:#000028;border:2px solid #10b981">#10b981</div>
+      <div rounded-md px-2 py-3 text-white style="background:rgba(6,95,70,0.2)">#065f46</div>
+      <div flex items-center font-bold>Pink</div>
+      <div rounded-md px-2 py-3 text="#f9a8d4" style="background:#000028;color:#f9a8d4">#f9a8d4</div>
+      <div rounded-md px-2 py-3 style="background:#000028;border:2px solid #ec4899">#ec4899</div>
+      <div rounded-md px-2 py-3 text-white style="background:rgba(157,23,77,0.2)">#9d174d</div>
+      <div flex items-center font-bold>Sky</div>
+      <div rounded-md px-2 py-3 text="#7dd3fc" style="background:#000028;color:#7dd3fc">#7dd3fc</div>
+      <div rounded-md px-2 py-3 style="background:#000028;border:2px solid #0ea5e9">#0ea5e9</div>
+      <div rounded-md px-2 py-3 text-white style="background:rgba(7,89,133,0.2)">#075985</div>
+    </div>
+    <div mt-3 text-xs opacity-70>Use: text-*-300 · border-*-500 · bg-*-800/20</div>
+  </section>
+</div>
 

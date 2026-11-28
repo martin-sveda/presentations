@@ -61,6 +61,10 @@ dist/
 To rehearse without pushing, run `pnpm run build`, `pnpm run test:pdf`, and
 `pnpm run preview`.
 
+The build retries transient errors when removing the root `dist/`. If it still
+fails with `ENOTEMPTY`, stop any other builds or PDF exports writing to `dist/`
+and try again.
+
 ## Add a deck
 
 Create `packages/<YYYY-MM-DD>-<slug>/` with its own `slides.md`, assets, and
