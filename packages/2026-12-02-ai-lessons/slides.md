@@ -124,10 +124,10 @@ glowSeed: 95
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid indigo-500" bg="indigo-800/40">
-      <div i-carbon:compass text-indigo-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
+      <div i-carbon:compass text-violet-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div font-bold>The boom of OpenAI ChatGPT</div>
@@ -137,10 +137,10 @@ glowSeed: 95
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid indigo-500" bg="indigo-800/40">
-      <div i-carbon:chart-evaluation text-indigo-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
+      <div i-carbon:chart-evaluation text-violet-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div font-bold>Management attention</div>
@@ -150,10 +150,10 @@ glowSeed: 95
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid indigo-500" bg="indigo-800/40">
-      <div i-carbon:time text-indigo-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
+      <div i-carbon:time text-violet-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div font-bold>High expectation were established</div>
@@ -163,10 +163,10 @@ glowSeed: 95
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid cyan-500" bg="cyan-800/40">
-      <div i-carbon:security text-cyan-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid sky-500" bg="sky-800/20">
+      <div i-carbon:security text-sky-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div font-bold>AI hackathlons & AI weeks</div>
@@ -184,10 +184,10 @@ glowSeed: 95
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid cyan-500" bg="cyan-800/40">
-      <div i-carbon:network-4 text-cyan-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid sky-500" bg="sky-800/20">
+      <div i-carbon:network-4 text-sky-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div font-bold>AI remained the dominant narrative for management</div>
@@ -221,10 +221,10 @@ This is where trust holds.
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
       <div i-carbon:list-checked text-emerald-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div>New models on ther block</div>
@@ -233,10 +233,10 @@ This is where trust holds.
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:location-hazard text-pink-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div>All those fancy /commands and context</div>
@@ -246,7 +246,7 @@ This is where trust holds.
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:ai-status-rejected text-pink-300 />
     </div>
   </div>
@@ -257,7 +257,7 @@ This is where trust holds.
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:ai-status-rejected text-pink-300 />
     </div>
   </div>
@@ -269,8 +269,8 @@ This is where trust holds.
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid indigo-500" bg="indigo-800/40">
-      <div i-carbon:compass text-indigo-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
+      <div i-carbon:compass text-violet-300 />
     </div>
   </div>
   <div pt-1>
@@ -313,7 +313,7 @@ glowSeed: 140
 
 <div flex gap-4 relative pt-15 pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
       <div i-carbon:chat text-violet-300 />
     </div>
   </div>
@@ -342,10 +342,10 @@ glowSeed: 175
 
 <div v-click flex gap-4 relative pb-10>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:chart-evaluation text-pink-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div font-bold>We intended to inspire people</div>
@@ -355,10 +355,10 @@ glowSeed: 175
 
 <div v-click flex gap-4 relative pb-10>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:face-dissatisfied text-pink-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div font-bold>Their question was: ‘How does this help us deliver our product?’</div>
@@ -369,10 +369,10 @@ glowSeed: 175
 
 <div v-click flex gap-4 relative pb-10>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:tool-kit text-pink-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div font-bold>The ultimate question that was in front of</div>
@@ -411,10 +411,10 @@ Impressive examples were not enough. We needed to help people learn to work with
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:currency-dollar text-pink-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div font-bold>Task Framing</div>
@@ -424,7 +424,7 @@ Impressive examples were not enough. We needed to help people learn to work with
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:play text-pink-300 />
     </div>
   </div>
@@ -437,7 +437,7 @@ Impressive examples were not enough. We needed to help people learn to work with
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:play text-pink-300 />
     </div>
   </div>
@@ -450,7 +450,7 @@ Impressive examples were not enough. We needed to help people learn to work with
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:play text-pink-300 />
     </div>
   </div>
@@ -469,7 +469,7 @@ Impressive examples were not enough. We needed to help people learn to work with
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:play text-pink-300 />
     </div>
   </div>
@@ -482,7 +482,7 @@ Impressive examples were not enough. We needed to help people learn to work with
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:play text-pink-300 />
     </div>
   </div>
@@ -495,7 +495,7 @@ Impressive examples were not enough. We needed to help people learn to work with
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:play text-pink-300 />
     </div>
   </div>
@@ -505,9 +505,9 @@ Impressive examples were not enough. We needed to help people learn to work with
   </div>
 </div>
 
-  <div v-click border="2 solid red-800" bg="red-800/20" rounded-lg overflow-hidden mt-4>
-    <div bg="red-800/40" px-4 py-2 flex items-center>
-      <div i-carbon:chip text-red-300 text-xl mr-2 />
+  <div v-click rounded-lg overflow-hidden mt-4 style="border:2px solid var(--status-bad);background:rgba(198,40,59,.2)">
+    <div px-4 py-2 flex items-center style="background:rgba(198,40,59,.2)">
+      <div i-carbon:chip text-xl mr-2 style="color:var(--status-bad)" />
       <span font-bold>We made this list "Competence Expectations"</span>
     </div>
     <div px-4 py-3 text-sm>
@@ -538,88 +538,88 @@ Learning is supported practice on real work, not just access to courses.
   >
     <div
       v-click="1"
-      border="2 solid yellow-800" bg="yellow-800/20"
+      border="2 solid amber-500" bg="amber-800/20"
       rounded-lg overflow-hidden transition-all duration-500
       :class="$clicks === 5 ? 'opacity-40' : ''"
     >
-      <div bg="yellow-800/40" px-4 py-3 flex items-center>
+      <div bg="amber-800/20" px-4 py-3 flex items-center>
         <div i-carbon:idea text-3xl mr-3 />
         <span font-bold>Real project need</span>
       </div>
       <div px-4 py-3 flex flex-col gap-2>
         <div flex items-center gap-2>
-          <div i-carbon:checkmark-outline text-green-400 />
+          <div i-carbon:checkmark-outline style="color:var(--status-good)" />
           <span>One competence</span>
         </div>
         <div flex items-center gap-2>
-          <div i-carbon:checkmark-outline text-green-400 />
+          <div i-carbon:checkmark-outline style="color:var(--status-good)" />
           <span>One habit</span>
         </div>
         <div flex items-center gap-2>
-          <div i-carbon:checkmark-outline text-green-400 />
+          <div i-carbon:checkmark-outline style="color:var(--status-good)" />
           <span>One real task</span>
         </div>
         <div flex items-center gap-2>
-          <div i-carbon:checkmark-outline text-green-400 />
+          <div i-carbon:checkmark-outline style="color:var(--status-good)" />
           <span>Clear evidence</span>
         </div>
         <div flex items-center gap-2>
-          <div i-carbon:checkmark-outline text-green-400 />
+          <div i-carbon:checkmark-outline style="color:var(--status-good)" />
           <span>The supprt needed</span>
         </div>
       </div>
     </div>
     <div
       v-click="2"
-      border="2 solid cyan-800" bg="cyan-800/20"
+      border="2 solid sky-500" bg="sky-800/20"
       rounded-lg overflow-hidden transition-all duration-500
       :class="$clicks === 5 ? 'opacity-40' : ''"
       mt-10
     >
-      <div bg="cyan-800/40" px-4 py-3 flex items-center>
+      <div bg="sky-800/20" px-4 py-3 flex items-center>
         <div i-carbon:3rd-party-connected text-3xl mr-3 />
         <span font-bold>Connect responsibilities</span>
       </div>
       <div px-4 py-3 flex flex-col gap-2>
         <div flex items-center gap-2>
-          <div i-carbon:checkmark-outline text-green-400 />
+          <div i-carbon:checkmark-outline style="color:var(--status-good)" />
           <span>Project leader</span>
         </div>
         <div flex items-center gap-2>
-          <div i-carbon:checkmark-outline text-green-400 />
+          <div i-carbon:checkmark-outline style="color:var(--status-good)" />
           <span>Employee and team leader</span>
         </div>
         <div flex items-center gap-2>
-          <div i-carbon:checkmark-outline text-green-400 />
+          <div i-carbon:checkmark-outline style="color:var(--status-good)" />
           <span>Employee</span>
         </div>
       </div>
     </div>
     <div
       v-click="3"
-      border="2 solid blue-800" bg="blue-800/20"
+      border="2 solid sky-500" bg="sky-800/20"
       rounded-lg overflow-hidden transition-all duration-500
       :class="$clicks === 5 ? 'opacity-40' : ''"
     >
-      <div bg="blue-800/40" px-4 py-3 flex items-center>
+      <div bg="sky-800/20" px-4 py-3 flex items-center>
         <div i-carbon:user-feedback text-3xl mr-3 />
         <span font-bold>Make room for learning and review</span>
       </div>
       <div px-4 py-3 flex flex-col gap-2>
         <div flex items-center gap-2>
-          <div i-carbon:checkmark-outline text-green-400 />
+          <div i-carbon:checkmark-outline style="color:var(--status-good)" />
           <span>Value</span>
         </div>
         <div flex items-center gap-2>
-          <div i-carbon:checkmark-outline text-green-400 />
+          <div i-carbon:checkmark-outline style="color:var(--status-good)" />
           <span>Quality</span>
         </div>
         <div flex items-center gap-2>
-          <div i-carbon:checkmark-outline text-green-400 />
+          <div i-carbon:checkmark-outline style="color:var(--status-good)" />
           <span>Learning</span>
         </div>
         <div flex items-center gap-2>
-          <div i-carbon:checkmark-outline text-green-400 />
+          <div i-carbon:checkmark-outline style="color:var(--status-good)" />
           <span>Capacity</span>
         </div>
       </div>
@@ -635,7 +635,7 @@ Learning is supported practice on real work, not just access to courses.
   <div flex items-center justify-center>
     <div relative>
       <div
-        border="2 solid green-800" bg="green-800/20"
+        border="2 solid emerald-500" bg="emerald-800/20"
         rounded-lg p-4 w-full
       >
         <div text-center font-bold text-xl mb-3>Learning needs a relevant project purpose, focused practice, time and support, and evidence discussed in a Grow talk.</div>
@@ -664,10 +664,10 @@ How do we make useful experience available beyond the person who discovered it?
 
 <div flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
       <div i-carbon:list-checked text-emerald-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div>Present AI ideas and approaches (don't focus on result)</div>
@@ -676,10 +676,10 @@ How do we make useful experience available beyond the person who discovered it?
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:location-hazard text-pink-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div>Others can ask questions and discuss the approach</div>
@@ -689,10 +689,10 @@ How do we make useful experience available beyond the person who discovered it?
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:ai-status-rejected text-pink-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div>Connect this sharing with our common repository of reusable agents, skills, prompts, and MCP integrations</div>
@@ -701,7 +701,7 @@ How do we make useful experience available beyond the person who discovered it?
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:ai-status-rejected text-pink-300 />
     </div>
   </div>
@@ -747,10 +747,10 @@ Who helps people move from an interesting idea to applying it themselves?
 
 <div flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
       <div i-carbon:list-checked text-emerald-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div>Enthusiastic practitioners providing AI help and guidance</div>
@@ -759,10 +759,10 @@ Who helps people move from an interesting idea to applying it themselves?
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:location-hazard text-pink-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div>A human support layer alongside courses, learning paths, and tools</div>
@@ -772,10 +772,10 @@ Who helps people move from an interesting idea to applying it themselves?
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:ai-status-rejected text-pink-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div>Help colleagues connect AI approaches to their own tasks and constraints</div>
@@ -822,10 +822,10 @@ How can people see what to improve in the way they work with AI?
 
 <div flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
       <div i-carbon:list-checked text-emerald-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div>Our internal fork of Microsoft's AI Engineering Coach with MANY improvements</div>
@@ -834,10 +834,10 @@ How can people see what to improve in the way they work with AI?
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:location-hazard text-pink-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div>Observe habits, reflect, try one improvement, optionally share</div>
@@ -847,10 +847,10 @@ How can people see what to improve in the way they work with AI?
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/40">
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
       <div i-carbon:ai-status-rejected text-pink-300 />
     </div>
-    <div w-px flex-1 bg="white/15" />
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div>Core analytics stay local. Sharing is your choice.</div>
@@ -946,66 +946,66 @@ glowSeed: 130
 <div mt-12 grid h-62 items-center style="grid-template-columns: minmax(0, 1fr) 72px minmax(0, 1.18fr) 96px minmax(0, 1.12fr)">
   <div grid grid-rows-2 h-full items-center>
     <div flex items-center gap-3>
-      <div flex items-center justify-center w-11 h-11 shrink-0 rounded-xl bg="teal-500/25" text-teal-200>
+      <div flex items-center justify-center w-11 h-11 shrink-0 rounded-xl style="background:rgba(0,204,204,.2);color:var(--siemens-bright-petrol)">
         <div i-carbon:idea text-2xl />
       </div>
       <div>
-        <div text-lg font-bold text-teal-200>What AI can do</div>
+        <div text-lg font-bold style="color:var(--siemens-bright-petrol)">What AI can do</div>
         <div text-sm opacity-80>Capabilities and limits</div>
       </div>
     </div>
     <div flex items-center gap-3>
-      <div flex items-center justify-center w-11 h-11 shrink-0 rounded-xl bg="orange-500/25" text-orange-200>
+      <div flex items-center justify-center w-11 h-11 shrink-0 rounded-xl bg="amber-800/20" text-amber-300>
         <div i-carbon:flag text-2xl />
       </div>
       <div>
-        <div text-lg font-bold text-orange-200>Real project pain points</div>
+        <div text-lg font-bold text-amber-300>Real project pain points</div>
         <div text-sm opacity-80>Actual tasks and priorities</div>
       </div>
     </div>
   </div>
 
   <svg v-click="1" class="h-full w-full" viewBox="0 0 72 248" aria-hidden="true" fill="none" stroke-width="2.5">
-    <path d="M4 62 H17 C41 62 37 124 65 124 H72" stroke="#2dd4bf" />
-    <path d="M4 186 H17 C41 186 37 124 65 124 H72" stroke="#fb923c" />
-    <circle cx="4" cy="62" r="3.5" fill="#2dd4bf" />
-    <circle cx="4" cy="186" r="3.5" fill="#fb923c" />
+    <path d="M4 62 H17 C41 62 37 124 65 124 H72" stroke="var(--siemens-bright-petrol)" />
+    <path d="M4 186 H17 C41 186 37 124 65 124 H72" stroke="#f59e0b" />
+    <circle cx="4" cy="62" r="3.5" fill="var(--siemens-bright-petrol)" />
+    <circle cx="4" cy="186" r="3.5" fill="#f59e0b" />
   </svg>
 
-  <div v-click="1" rounded-2xl border="1 solid violet-300/65" px-3 py-6 text-center class="bg-gradient-to-br from-violet-700 to-indigo-950 shadow-[0_0_34px_rgba(139,92,246,0.4)]">
-    <div i-carbon:3rd-party-connected mx-auto text-3xl text-violet-100 />
+  <div v-click="1" rounded-2xl border="1 solid violet-500" px-3 py-6 text-center class="bg-gradient-to-br from-violet-800/20 to-black shadow-[0_0_34px_rgba(139,92,246,0.4)]">
+    <div i-carbon:3rd-party-connected mx-auto text-3xl text-violet-300 />
     <div mt-2 text-2xl leading-tight font-bold>Project managers</div>
-    <div mt-2 text-sm text-violet-100>Pick the right work.<br />Set expectations with the team.</div>
+    <div mt-2 text-sm text-violet-300>Pick the right work.<br />Set expectations with the team.</div>
   </div>
 
   <svg v-click="2" class="h-full w-full" viewBox="0 0 96 248" aria-hidden="true" fill="none" stroke-width="2.5">
-    <path d="M0 124 H17 C44 124 48 31 85 31 H92" stroke="#fbbf24" />
-    <path d="M0 124 H17 C44 124 48 93 85 93 H92" stroke="#34d399" />
-    <path d="M0 124 H17 C44 124 48 155 85 155 H92" stroke="#38bdf8" />
-    <path d="M0 124 H17 C44 124 48 217 85 217 H92" stroke="#f472b6" />
-    <path d="M0 124 H17" stroke="#c4b5fd" />
-    <circle cx="17" cy="124" r="4" fill="#c4b5fd" />
-    <circle cx="92" cy="31" r="3.5" fill="#fbbf24" />
-    <circle cx="92" cy="93" r="3.5" fill="#34d399" />
-    <circle cx="92" cy="155" r="3.5" fill="#38bdf8" />
-    <circle cx="92" cy="217" r="3.5" fill="#f472b6" />
+    <path d="M0 124 H17 C44 124 48 31 85 31 H92" stroke="#f59e0b" />
+    <path d="M0 124 H17 C44 124 48 93 85 93 H92" stroke="#10b981" />
+    <path d="M0 124 H17 C44 124 48 155 85 155 H92" stroke="#0ea5e9" />
+    <path d="M0 124 H17 C44 124 48 217 85 217 H92" stroke="#ec4899" />
+    <path d="M0 124 H17" stroke="#8b5cf6" />
+    <circle cx="17" cy="124" r="4" fill="#8b5cf6" />
+    <circle cx="92" cy="31" r="3.5" fill="#f59e0b" />
+    <circle cx="92" cy="93" r="3.5" fill="#10b981" />
+    <circle cx="92" cy="155" r="3.5" fill="#0ea5e9" />
+    <circle cx="92" cy="217" r="3.5" fill="#ec4899" />
   </svg>
 
   <div v-click="2" relative pl-3 grid grid-rows-4 h-full items-center>
-    <div absolute bottom-full left-3 mb-1 text-xs uppercase tracking-wide text-violet-200>What could improve?</div>
-    <div flex items-center gap-3 text-amber-200>
+    <div absolute bottom-full left-3 mb-1 text-xs uppercase tracking-wide text-violet-300>What could improve?</div>
+    <div flex items-center gap-3 text-amber-300>
       <span i-carbon:timer shrink-0 text-2xl />
       <span text-lg font-bold>Faster turnaround</span>
     </div>
-    <div flex items-center gap-3 text-emerald-200>
+    <div flex items-center gap-3 text-emerald-300>
       <span i-carbon:list-checked shrink-0 text-2xl />
       <span text-lg font-bold>Stronger verification</span>
     </div>
-    <div flex items-center gap-3 text-sky-200>
+    <div flex items-center gap-3 text-sky-300>
       <span i-carbon:idea shrink-0 text-2xl />
       <span text-lg font-bold>More viable designs</span>
     </div>
-    <div flex items-center gap-3 text-pink-200>
+    <div flex items-center gap-3 text-pink-300>
       <span i-carbon:compare shrink-0 text-2xl />
       <span text-lg font-bold>Clearer trade-offs</span>
     </div>
@@ -1122,13 +1122,13 @@ clicks: 4
 .polished-card {
   position: relative;
   padding: 22px;
-  border: 1px solid #ffffff24;
+  border: 1px solid rgba(255, 255, 255, .1);
   border-radius: 16px;
-  background: #ffffff06;
+  background: rgba(255, 255, 255, .1);
 }
 .polished-label {
   margin-bottom: 14px;
-  color: #ffffff80;
+  color: rgba(255, 255, 255, .7);
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -1142,7 +1142,7 @@ clicks: 4
 .polished-constraints {
   margin-top: 24px;
   padding-top: 17px;
-  border-top: 1px dashed #f9a8d44d;
+  border-top: 1px dashed rgba(236, 72, 153, .35);
 }
 .polished-constraints .polished-label {
   margin-bottom: 12px;
@@ -1170,8 +1170,8 @@ clicks: 4
   letter-spacing: 0.12em;
 }
 .polished-result {
-  border-color: #00cccc55;
-  background: #00cccc08;
+  border-color: rgba(0, 204, 204, .35);
+  background: rgba(0, 204, 204, .08);
   transition: border-color 400ms ease, background 400ms ease;
 }
 .polished-sticker {
@@ -1179,10 +1179,10 @@ clicks: 4
   top: -13px;
   right: 14px;
   padding: 5px 11px;
-  border: 1px solid #00cccc80;
+  border: 1px solid rgba(0, 204, 204, .5);
   border-radius: 6px;
-  background: #073637;
-  color: #9ff;
+  background: var(--siemens-deep-blue);
+  color: var(--siemens-bright-petrol);
   font-size: 12px;
   font-weight: 600;
   transform: rotate(5deg);
@@ -1194,8 +1194,8 @@ clicks: 4
   margin-top: 15px;
   padding: 5px 9px;
   border-radius: 6px;
-  background: #00cccc18;
-  color: #67e8f9;
+  background: rgba(0, 204, 204, .1);
+  color: #7dd3fc;
   font-size: 13px;
   transition: opacity 400ms ease;
 }
@@ -1221,15 +1221,15 @@ clicks: 4
   font-weight: 700;
 }
 .polished-reviewed .polished-result {
-  border-color: #f9a8d466;
-  background: #f9a8d408;
+  border-color: rgba(236, 72, 153, .4);
+  background: rgba(157, 23, 77, .2);
 }
 .polished-reviewed .polished-benchmark {
   opacity: 0.45;
 }
 .polished-reviewed .polished-sticker {
-  border-color: #f9a8d480;
-  background: #3b1730;
+  border-color: rgba(236, 72, 153, .5);
+  background: rgba(157, 23, 77, .2);
   color: #f9a8d4;
   text-decoration: line-through;
   text-decoration-thickness: 2px;
@@ -1247,7 +1247,7 @@ clicks: 4
 }
 .polished-footnote {
   margin-top: 8px;
-  color: #ffffff90;
+  color: rgba(255, 255, 255, .7);
   font-size: 12px;
 }
 </style>
@@ -1326,15 +1326,15 @@ clicks: 3
 }
 .judgement-check {
   padding: 21px 18px;
-  border: 1px solid #ffffff24;
+  border: 1px solid rgba(255, 255, 255, .1);
   border-radius: 14px;
-  background: #ffffff06;
+  background: rgba(255, 255, 255, .1);
 }
 .judgement-step {
   display: flex;
   align-items: center;
   gap: 9px;
-  color: #ffffff80;
+  color: rgba(255, 255, 255, .7);
   font-size: 10px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1356,8 +1356,8 @@ clicks: 3
   line-height: 1.6;
 }
 .judgement-verification {
-  border-color: #00ffb955;
-  background: #00ffb908;
+  border-color: rgba(0, 255, 185, .35);
+  background: rgba(0, 255, 185, .08);
 }
 .judgement-ownership {
   margin-top: 29px;
@@ -1424,7 +1424,7 @@ clicks: 3
 .role-shift-premise {
   padding-left: 18px;
   border-left: 3px solid var(--siemens-bright-petrol);
-  color: #ffffffd9;
+  color: rgba(255, 255, 255, .7);
   font-size: 20px;
   line-height: 1.45;
 }
@@ -1437,16 +1437,16 @@ clicks: 3
 .role-shift-card {
   align-self: stretch;
   padding: 20px;
-  border: 1px solid #ffffff24;
+  border: 1px solid rgba(255, 255, 255, .1);
   border-radius: 14px;
-  background: #ffffff06;
+  background: rgba(255, 255, 255, .1);
   transition: border-color 240ms ease, background-color 240ms ease;
 }
 .role-shift-step {
   display: flex;
   align-items: center;
   gap: 9px;
-  color: #ffffff99;
+  color: rgba(255, 255, 255, .7);
   font-size: 11px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1468,7 +1468,7 @@ clicks: 3
   line-height: 1.45;
 }
 .role-shift-arrow {
-  color: #ffffff80;
+  color: rgba(255, 255, 255, .7);
   text-align: center;
   font-size: 26px;
 }
@@ -1478,15 +1478,15 @@ clicks: 3
   font-weight: 600;
 }
 .role-shift-ai .role-shift-implement {
-  border-color: #00ffb955;
-  background: #00ffb908;
+  border-color: rgba(0, 255, 185, .35);
+  background: rgba(0, 255, 185, .08);
 }
 .role-shift-implement .role-shift-label {
   color: var(--siemens-bright-green);
 }
 .role-shift-judgement .role-shift-define {
-  border-color: #6de5df66;
-  background: #6de5df0d;
+  border-color: rgba(0, 204, 204, .4);
+  background: rgba(0, 204, 204, .08);
 }
 .role-shift-define .role-shift-label {
   color: var(--siemens-bright-petrol);
@@ -1494,8 +1494,8 @@ clicks: 3
 .role-shift-takeaway {
   margin-top: 25px;
   padding: 12px 17px;
-  border-left: 3px solid #f9a8d4;
-  background: #f9a8d40d;
+  border-left: 3px solid #ec4899;
+  background: rgba(157, 23, 77, .2);
   font-size: 16px;
   line-height: 1.45;
 }
@@ -1528,25 +1528,25 @@ clicks: 3
     <svg class="mars-scene" viewBox="0 0 448 228" role="img" aria-label="Illustration of NASA’s Curiosity rover crossing Mars along a four-waypoint route">
       <defs>
         <linearGradient id="learning-mars-ground" x2="0" y2="1">
-          <stop offset="0" stop-color="#ad584d" stop-opacity=".67" />
-          <stop offset="1" stop-color="#301e31" stop-opacity=".08" />
+          <stop offset="0" stop-color="#92400e" stop-opacity=".67" />
+          <stop offset="1" stop-color="var(--siemens-deep-blue)" stop-opacity=".08" />
         </linearGradient>
         <linearGradient id="learning-rover-deck" x2="0" y2="1">
-          <stop offset="0" stop-color="#e5ddd0" />
-          <stop offset="1" stop-color="#a69e96" />
+          <stop offset="0" stop-color="#ffffff" />
+          <stop offset="1" stop-color="#ffffffb3" />
         </linearGradient>
         <g id="learning-rover-wheel">
-          <path d="M-7-10H0V10H-7C-17 10-17-10-7-10Z" fill="#35424b" stroke="#99a6a5" stroke-width=".8" />
-          <path d="M-11-8h6m-9 4h6m-7 4h6m-5 4h6m-3 4h6" fill="none" stroke="#a1aaa9" stroke-width="1" />
-          <ellipse rx="7.5" ry="10" fill="#18252f" stroke="#b7c1bd" stroke-width="1" />
-          <ellipse rx="5" ry="7" fill="none" stroke="#7c8e96" stroke-width=".8" />
-          <path d="M0-7V7M-5 0H5M-3.5-5l7 10m0-10-7 10" stroke="#7c8e96" stroke-width=".65" />
-          <ellipse rx="2.3" ry="3" fill="#d0c4af" />
+          <path d="M-7-10H0V10H-7C-17 10-17-10-7-10Z" fill="var(--siemens-deep-blue)" stroke="#ffffffb3" stroke-width=".8" />
+          <path d="M-11-8h6m-9 4h6m-7 4h6m-5 4h6m-3 4h6" fill="none" stroke="#ffffffb3" stroke-width="1" />
+          <ellipse rx="7.5" ry="10" fill="var(--siemens-deep-blue)" stroke="#ffffffb3" stroke-width="1" />
+          <ellipse rx="5" ry="7" fill="none" stroke="#ffffffb3" stroke-width=".8" />
+          <path d="M0-7V7M-5 0H5M-3.5-5l7 10m0-10-7 10" stroke="#ffffffb3" stroke-width=".65" />
+          <ellipse rx="2.3" ry="3" fill="#ffffffb3" />
         </g>
       </defs>
       <path d="M8 179 64 154 111 161 174 118 207 131 270 88 313 98 362 65 442 95V228H8Z" fill="url(#learning-mars-ground)" />
-      <path d="M8 179 64 154 111 161 174 118 207 131 270 88 313 98 362 65 442 95M8 203l67-19 38 4 79-46 47 4 60-35 40 4 29-17 74 14M148 218l48-23 30 3 74-44 51-9 41-25 50 12" fill="none" stroke="#d58a71" stroke-opacity=".48" />
-      <path d="M36 205 111 190 228 150 351 107" fill="none" stroke="#f5b28e" stroke-width="1.5" stroke-dasharray="4 6" />
+      <path d="M8 179 64 154 111 161 174 118 207 131 270 88 313 98 362 65 442 95M8 203l67-19 38 4 79-46 47 4 60-35 40 4 29-17 74 14M148 218l48-23 30 3 74-44 51-9 41-25 50 12" fill="none" stroke="#f59e0b" stroke-opacity=".48" />
+      <path d="M36 205 111 190 228 150 351 107" fill="none" stroke="#fcd34d" stroke-width="1.5" stroke-dasharray="4 6" />
       <g v-for="(point, index) in [[36, 205], [111, 190], [228, 150], [351, 107]]" :key="index" class="mars-stop" :class="{ 'mars-stop-reached': $clicks >= index }" :transform="`translate(${point[0]}, ${point[1]})`">
         <circle r="12" />
         <text text-anchor="middle" y="4">{{ index + 1 }}</text>
@@ -1557,26 +1557,26 @@ clicks: 3
           <use href="#learning-rover-wheel" x="57" y="35" />
           <use href="#learning-rover-wheel" x="95" y="30" />
         </g>
-        <g stroke="#192632" stroke-width="1.2" stroke-linejoin="round">
+        <g stroke="var(--siemens-deep-blue)" stroke-width="1.2" stroke-linejoin="round">
           <path d="M9 27 31 9 99 5 116 16 94 33Z" fill="url(#learning-rover-deck)" />
-          <path d="M9 27 94 33 94 46 16 41Z" fill="#9a8978" />
-          <path d="M94 33 116 16 114 33 94 46Z" fill="#c0b3a2" />
-          <path d="M26 22 41 13 65 12 52 23ZM63 24 78 11 94 10 103 16 90 26Z" fill="#556471" />
-          <path d="M32 32l19 1v8l-19-2Zm30 2 22 2v7l-22-2Z" fill="#36454f" />
-          <path d="m35 35 13 1m-13 1 13 1m18-1 14 1m-14 1 14 1" fill="none" stroke="#b9c2bd" stroke-width=".75" />
-          <path d="m100 33 10-8-1 5-9 8Z" fill="#253540" />
-          <path d="M12 24 29 10 38 11 38 16 22 29Z" fill="#737e84" />
-          <path d="m16 23 14-11m-10 13 14-12m-11 14 14-12" fill="none" stroke="#ccc4b3" stroke-width=".9" />
-          <path d="M51 17V9m-8 0 14-4 8 2-14 5Z" fill="#c5b8a2" stroke="#657781" />
-          <path d="M72 24 74 1 73-9 81-9 81 4 79 24Z" fill="#c8bdac" />
-          <path d="M68-10 81-14 90-11 90-4 78 0 68-3Z" fill="#d8cbb8" />
-          <path d="m78-7 12-4v7L78 0Z" fill="#3a4b58" />
-          <circle cx="85" cy="-6" r="2.1" fill="#65f2ce" stroke="none" />
+          <path d="M9 27 94 33 94 46 16 41Z" fill="#ffffffb3" />
+          <path d="M94 33 116 16 114 33 94 46Z" fill="#ffffffb3" />
+          <path d="M26 22 41 13 65 12 52 23ZM63 24 78 11 94 10 103 16 90 26Z" fill="var(--siemens-deep-blue)" />
+          <path d="M32 32l19 1v8l-19-2Zm30 2 22 2v7l-22-2Z" fill="var(--siemens-deep-blue)" />
+          <path d="m35 35 13 1m-13 1 13 1m18-1 14 1m-14 1 14 1" fill="none" stroke="#ffffffb3" stroke-width=".75" />
+          <path d="m100 33 10-8-1 5-9 8Z" fill="var(--siemens-deep-blue)" />
+          <path d="M12 24 29 10 38 11 38 16 22 29Z" fill="#ffffffb3" />
+          <path d="m16 23 14-11m-10 13 14-12m-11 14 14-12" fill="none" stroke="#ffffffb3" stroke-width=".9" />
+          <path d="M51 17V9m-8 0 14-4 8 2-14 5Z" fill="#ffffffb3" stroke="var(--siemens-deep-blue)" />
+          <path d="M72 24 74 1 73-9 81-9 81 4 79 24Z" fill="#ffffffb3" />
+          <path d="M68-10 81-14 90-11 90-4 78 0 68-3Z" fill="#ffffffb3" />
+          <path d="m78-7 12-4v7L78 0Z" fill="var(--siemens-deep-blue)" />
+          <circle cx="85" cy="-6" r="2.1" fill="var(--siemens-bright-green)" stroke="none" />
         </g>
-        <path d="M57 39 43 48 31 55M43 48 68 53M57 39 86 40 104 50M109 33 121 40 129 34" fill="none" stroke="#28323d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-        <path d="M57 39 43 48 31 55M43 48 68 53M57 39 86 40 104 50M109 33 121 40 129 34" fill="none" stroke="#d4bc9d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-        <circle cx="57" cy="39" r="2.6" fill="#c3c8c1" stroke="#354652" />
-        <path d="m126 32 5-2 3 4-5 3Z" fill="#a9b4b6" stroke="#394d58" />
+        <path d="M57 39 43 48 31 55M43 48 68 53M57 39 86 40 104 50M109 33 121 40 129 34" fill="none" stroke="var(--siemens-deep-blue)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M57 39 43 48 31 55M43 48 68 53M57 39 86 40 104 50M109 33 121 40 129 34" fill="none" stroke="#ffffffb3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="57" cy="39" r="2.6" fill="#ffffffb3" stroke="var(--siemens-deep-blue)" />
+        <path d="m126 32 5-2 3 4-5 3Z" fill="#ffffffb3" stroke="var(--siemens-deep-blue)" />
         <use href="#learning-rover-wheel" x="31" y="55" />
         <use href="#learning-rover-wheel" x="68" y="53" />
         <use href="#learning-rover-wheel" x="104" y="50" />
@@ -1614,22 +1614,22 @@ clicks: 3
   font-size: 11px;
 }
 .mars-caption {
-  fill: #f5b28e;
+  fill: #fcd34d;
   letter-spacing: 2px;
 }
 .mars-stop circle {
-  fill: #282331;
-  stroke: #ad7e76;
+  fill: var(--siemens-deep-blue);
+  stroke: #f59e0b;
 }
 .mars-stop text {
-  fill: #edd4cc;
+  fill: #ffffffb3;
 }
 .mars-stop-reached circle {
-  fill: #65f2ce;
-  stroke: #65f2ce;
+  fill: var(--siemens-bright-green);
+  stroke: var(--siemens-bright-green);
 }
 .mars-stop-reached text {
-  fill: #141b25;
+  fill: var(--siemens-deep-blue);
 }
 .mars-rover {
   transform: translate(var(--rover-position));
@@ -1668,7 +1668,7 @@ clicks: 3
 .mars-quote {
   padding-left: 16px;
   border-left: 3px solid #f9a8d4;
-  color: #f9c6df;
+  color: #f9a8d4;
   font-size: 20px;
   font-weight: 600;
   line-height: 1.45;
@@ -1714,7 +1714,7 @@ hideWatermark: true
     <div mt-4 text-lg opacity-70>Questions?</div>
   </div>
   <!--
-  <div text-sm text="zinc-300" text-right flex flex-col gap-3 mt-3>
+  <div text-sm text="white/70" text-right flex flex-col gap-3 mt-3>
     <div>
       Martin Sveda
     </div>
@@ -1739,7 +1739,7 @@ Siemens and status colors stay. Accent utilities use five families with one shad
 </div>
 
 <div grid grid-cols-2 gap-3 text-xs>
-  <section rounded-xl border="1 solid white/15" bg="white/5" p-3>
+  <section rounded-xl border="1 solid white/10" bg="white/10" p-3>
     <div mb-2 text-sm font-bold uppercase tracking-wide opacity-70>Siemens colors</div>
     <div grid grid-cols-2 gap-2>
       <div rounded-md px-2 py-1 text-white style="background:#000028"><div>Deep blue</div><div opacity-70>#000028</div></div>
@@ -1768,7 +1768,7 @@ Siemens and status colors stay. Accent utilities use five families with one shad
     </div>
   </section>
 
-  <section rounded-xl border="1 solid white/15" bg="white/5" p-3>
+  <section rounded-xl border="1 solid white/10" bg="white/10" p-3>
     <div mb-2 text-sm font-bold uppercase tracking-wide opacity-70>Accent utilities</div>
     <div grid grid-cols-4 gap-2 text-xs opacity-70>
       <div></div>
