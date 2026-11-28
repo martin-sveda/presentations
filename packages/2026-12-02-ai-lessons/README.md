@@ -5,6 +5,13 @@ See the [workspace README](../../README.md) for setup, local preview, and deploy
 The chat replay in this copy is illustrative; the original internal transcript
 and planning materials are not included.
 
+## Audience review
+
+Select [AI Lessons Audience Reviewer](../../.github/agents/ai-lessons-audience-reviewer.agent.md)
+in Copilot Chat and ask: “Review AI Lessons for focus. What will experienced
+agent builders remember, and what three changes would make the talk more useful?”
+The agent gives slide-specific feedback without editing the deck.
+
 ## Bottleneck animation
 
 The speed-of-coding slide now uses `<DeliveryFlowPipeline />`, the four-stage

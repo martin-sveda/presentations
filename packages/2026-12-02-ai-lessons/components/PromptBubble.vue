@@ -1,12 +1,12 @@
 <script setup lang="ts">
-withDefaults(defineProps<{ label?: string, color?: 'sky' | 'violet' }>(), {
+withDefaults(defineProps<{ label?: string, color?: 'sky' | 'violet' | 'amber' }>(), {
   label: 'Prompt',
   color: 'sky',
 })
 </script>
 
 <template>
-  <div class="flex items-start gap-3 my-2" :class="color === 'violet' ? 'is-violet' : 'is-sky'">
+  <div class="flex items-start gap-3 my-2" :class="`is-${color}`">
     <div class="avatar shrink-0 mt-1 flex items-center justify-center w-8 h-8 rounded-full">
       <div class="i-carbon:user-avatar-filled-alt text-lg" />
     </div>
@@ -40,5 +40,15 @@ withDefaults(defineProps<{ label?: string, color?: 'sky' | 'violet' }>(), {
 .is-violet .bubble {
   border: 1px solid rgb(76 29 149);
   background: rgb(46 16 101 / 0.35);
+}
+
+.is-amber .avatar {
+  background: rgb(146 64 14 / 0.2);
+  border: 1px solid rgb(245 158 11 / 0.5);
+  color: #fcd34d;
+}
+.is-amber .bubble {
+  border: 1px solid rgb(245 158 11 / 0.65);
+  background: rgb(146 64 14 / 0.2);
 }
 </style>

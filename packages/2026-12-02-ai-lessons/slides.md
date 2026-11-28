@@ -125,7 +125,7 @@ glowSeed: 95
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
     <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
-      <div i-carbon:compass text-violet-300 />
+      <div i-carbon:chat text-violet-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -137,8 +137,8 @@ glowSeed: 95
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
-      <div i-carbon:chart-evaluation text-violet-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid sky-500" bg="sky-800/20">
+      <div i-carbon:bullhorn text-sky-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -150,8 +150,8 @@ glowSeed: 95
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
-      <div i-carbon:time text-violet-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid amber-500" bg="amber-800/20">
+      <div i-carbon:chart-column-target text-amber-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -163,8 +163,8 @@ glowSeed: 95
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid sky-500" bg="sky-800/20">
-      <div i-carbon:security text-sky-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
+      <div i-carbon:warning-alt text-pink-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -184,8 +184,8 @@ glowSeed: 95
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid sky-500" bg="sky-800/20">
-      <div i-carbon:network-4 text-sky-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
+      <div i-carbon:repeat text-violet-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -212,17 +212,17 @@ glowSeed: 42
 
 # Here comes the excitement
 
-This is where trust holds.
+When managers are off the leash
 
 ::left::
 
 <div mt-4 flex flex-col gap-0>
 
 
-<div v-click flex gap-4 relative pb-5>
+<div v-click flex gap-4 relative pb-6>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
-      <div i-carbon:list-checked text-emerald-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
+      <div i-carbon:machine-learning-model text-pink-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -231,10 +231,10 @@ This is where trust holds.
   </div>
 </div>
 
-<div v-click flex gap-4 relative pb-5>
+<div v-click flex gap-4 relative pb-6>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:location-hazard text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid sky-500" bg="sky-800/20">
+      <div i-carbon:terminal text-sky-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -244,10 +244,10 @@ This is where trust holds.
 </div>
 
 
-<div v-click flex gap-4 relative pb-5>
+<div v-click flex gap-4 relative pb-6>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:ai-status-rejected text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid amber-500" bg="amber-800/20">
+      <div i-carbon:magic-wand text-amber-300 />
     </div>
   </div>
   <div pt-1>
@@ -255,10 +255,10 @@ This is where trust holds.
   </div>
 </div>
 
-<div v-click flex gap-4 relative pb-5>
+<div v-click flex gap-4 relative pb-6>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:ai-status-rejected text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
+      <div i-carbon:screen text-emerald-300 />
     </div>
   </div>
   <div pt-1>
@@ -267,10 +267,10 @@ This is where trust holds.
 </div>
 
 
-<div v-click flex gap-4 relative pb-5>
+<div v-click flex gap-4 relative pb-6>
   <div flex flex-col items-center>
     <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
-      <div i-carbon:compass text-violet-300 />
+      <div i-carbon:chat text-violet-300 />
     </div>
   </div>
   <div pt-1>
@@ -318,12 +318,12 @@ glowSeed: 140
     </div>
   </div>
   <div pt-1>
-    <div font-bold>We answered a question about relevance with an **ABSURD** demonstration of capability</div>
+    We answered a question about relevance with an <b>**ABSURD**</b> demonstration of capability
     <div text-sm opacity-70>
 
 - Run whole of our code in virtual environment? Overnight!
 - Rewrite our TCP/IP stack from C to Rust? Overnight. This is fun!
-- Fixing a bug the team is investigating the whole week? Look, I find it and fix it. Overnight! 
+- Fixing a bug the team is investigating the whole week? Look, I found it and fix it for you. Overnight! 
 
 </div>
   </div>
@@ -343,7 +343,7 @@ glowSeed: 175
 <div v-click flex gap-4 relative pb-10>
   <div flex flex-col items-center>
     <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:chart-evaluation text-pink-300 />
+      <div i-carbon:hearing text-pink-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -355,8 +355,8 @@ glowSeed: 175
 
 <div v-click flex gap-4 relative pb-10>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:face-dissatisfied text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid amber-500" bg="amber-800/20">
+      <div i-carbon:chat text-amber-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -369,8 +369,8 @@ glowSeed: 175
 
 <div v-click flex gap-4 relative pb-10>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:tool-kit text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid sky-500" bg="sky-800/20">
+      <div i-carbon:roadmap text-sky-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -390,10 +390,9 @@ glowSeed: 190
 class: py-10
 ---
 
-# 02 · Back to the school
+# 02 · Hard Reset
 
-Training makes perfect
-
+Let's pretend the first time never happened
 
 
 ---
@@ -411,8 +410,8 @@ Impressive examples were not enough. We needed to help people learn to work with
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:currency-dollar text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
+      <div i-carbon:compass text-violet-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -424,8 +423,8 @@ Impressive examples were not enough. We needed to help people learn to work with
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:play text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid sky-500" bg="sky-800/20">
+      <div i-carbon:data-structured text-sky-300 />
     </div>
   </div>
   <div pt-1>
@@ -437,8 +436,8 @@ Impressive examples were not enough. We needed to help people learn to work with
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:play text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
+      <div i-carbon:tool-kit text-emerald-300 />
     </div>
   </div>
   <div pt-1>
@@ -450,8 +449,8 @@ Impressive examples were not enough. We needed to help people learn to work with
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:play text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid amber-500" bg="amber-800/20">
+      <div i-carbon:user-role text-amber-300 />
     </div>
   </div>
   <div pt-1>
@@ -469,8 +468,8 @@ Impressive examples were not enough. We needed to help people learn to work with
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:play text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
+      <div i-carbon:list-checked text-emerald-300 />
     </div>
   </div>
   <div pt-1>
@@ -482,8 +481,8 @@ Impressive examples were not enough. We needed to help people learn to work with
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:play text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
+      <div i-carbon:flow text-violet-300 />
     </div>
   </div>
   <div pt-1>
@@ -495,8 +494,8 @@ Impressive examples were not enough. We needed to help people learn to work with
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:play text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid sky-500" bg="sky-800/20">
+      <div i-carbon:save text-sky-300 />
     </div>
   </div>
   <div pt-1>
@@ -507,7 +506,7 @@ Impressive examples were not enough. We needed to help people learn to work with
 
   <div v-click rounded-lg overflow-hidden mt-4 style="border:2px solid var(--status-bad);background:rgba(198,40,59,.2)">
     <div px-4 py-2 flex items-center style="background:rgba(198,40,59,.2)">
-      <div i-carbon:chip text-xl mr-2 style="color:var(--status-bad)" />
+      <div i-carbon:document text-xl mr-2 style="color:var(--status-bad)" />
       <span font-bold>We made this list "Competence Expectations"</span>
     </div>
     <div px-4 py-3 text-sm>
@@ -664,8 +663,8 @@ How do we make useful experience available beyond the person who discovered it?
 
 <div flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
-      <div i-carbon:list-checked text-emerald-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
+      <div i-carbon:idea text-violet-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -676,8 +675,8 @@ How do we make useful experience available beyond the person who discovered it?
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:location-hazard text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid sky-500" bg="sky-800/20">
+      <div i-carbon:chat text-sky-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -689,8 +688,8 @@ How do we make useful experience available beyond the person who discovered it?
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:ai-status-rejected text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
+      <div i-carbon:folder-shared text-emerald-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -701,8 +700,8 @@ How do we make useful experience available beyond the person who discovered it?
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:ai-status-rejected text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid amber-500" bg="amber-800/20">
+      <div i-carbon:compass text-amber-300 />
     </div>
   </div>
   <div pt-1>
@@ -747,8 +746,8 @@ Who helps people move from an interesting idea to applying it themselves?
 
 <div flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
-      <div i-carbon:list-checked text-emerald-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid amber-500" bg="amber-800/20">
+      <div i-carbon:collaborate text-amber-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -759,8 +758,8 @@ Who helps people move from an interesting idea to applying it themselves?
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:location-hazard text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid sky-500" bg="sky-800/20">
+      <div i-carbon:headset text-sky-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -772,8 +771,8 @@ Who helps people move from an interesting idea to applying it themselves?
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:ai-status-rejected text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
+      <div i-carbon:connect text-emerald-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -782,7 +781,7 @@ Who helps people move from an interesting idea to applying it themselves?
   </div>
 </div>
 
-<PromptBubble v-click label="" pt-5>
+<PromptBubble v-click label="" color="amber" pt-5>
 People need someone to turn to, not just something to watch or read.
 </PromptBubble>
 
@@ -822,8 +821,8 @@ How can people see what to improve in the way they work with AI?
 
 <div flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
-      <div i-carbon:list-checked text-emerald-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
+      <div i-carbon:fork text-violet-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -834,8 +833,8 @@ How can people see what to improve in the way they work with AI?
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:location-hazard text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
+      <div i-carbon:renew text-emerald-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -847,8 +846,8 @@ How can people see what to improve in the way they work with AI?
 
 <div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:ai-status-rejected text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid sky-500" bg="sky-800/20">
+      <div i-carbon:locked text-sky-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
@@ -903,9 +902,6 @@ discovery makes network requests. Sharing remains the employee's choice.
 -->
 
 
-
-
-
 ---
 layoutClass: py-10
 glowSeed: 150
@@ -946,11 +942,11 @@ glowSeed: 130
 <div mt-12 grid h-62 items-center style="grid-template-columns: minmax(0, 1fr) 72px minmax(0, 1.18fr) 96px minmax(0, 1.12fr)">
   <div grid grid-rows-2 h-full items-center>
     <div flex items-center gap-3>
-      <div flex items-center justify-center w-11 h-11 shrink-0 rounded-xl style="background:rgba(0,204,204,.2);color:var(--siemens-bright-petrol)">
-        <div i-carbon:idea text-2xl />
+      <div flex items-center justify-center w-11 h-11 shrink-0 rounded-xl bg="sky-800/20" text-sky-300>
+        <div i-carbon:chip text-2xl />
       </div>
       <div>
-        <div text-lg font-bold style="color:var(--siemens-bright-petrol)">What AI can do</div>
+        <div text-lg font-bold text-sky-300>What AI can do</div>
         <div text-sm opacity-80>Capabilities and limits</div>
       </div>
     </div>
@@ -966,16 +962,16 @@ glowSeed: 130
   </div>
 
   <svg v-click="1" class="h-full w-full" viewBox="0 0 72 248" aria-hidden="true" fill="none" stroke-width="2.5">
-    <path d="M4 62 H17 C41 62 37 124 65 124 H72" stroke="var(--siemens-bright-petrol)" />
+    <path d="M4 62 H17 C41 62 37 124 65 124 H72" stroke="#0ea5e9" />
     <path d="M4 186 H17 C41 186 37 124 65 124 H72" stroke="#f59e0b" />
-    <circle cx="4" cy="62" r="3.5" fill="var(--siemens-bright-petrol)" />
+    <circle cx="4" cy="62" r="3.5" fill="#0ea5e9" />
     <circle cx="4" cy="186" r="3.5" fill="#f59e0b" />
   </svg>
 
-  <div v-click="1" rounded-2xl border="1 solid violet-500" px-3 py-6 text-center class="bg-gradient-to-br from-violet-800/20 to-black shadow-[0_0_34px_rgba(139,92,246,0.4)]">
-    <div i-carbon:3rd-party-connected mx-auto text-3xl text-violet-300 />
+  <div v-click="1" rounded-2xl px-3 py-6 text-center style="border:1px solid var(--siemens-bright-petrol);background:linear-gradient(to bottom right,rgba(0,113,111,.2),black);box-shadow:0 0 34px rgba(0,204,204,.3)">
+    <div i-carbon:user-role mx-auto text-3xl style="color:var(--siemens-bright-petrol)" />
     <div mt-2 text-2xl leading-tight font-bold>Project managers</div>
-    <div mt-2 text-sm text-violet-300>Pick the right work.<br />Set expectations with the team.</div>
+    <div mt-2 text-sm style="color:var(--siemens-bright-petrol)">Pick the right work.<br />Set expectations with the team.</div>
   </div>
 
   <svg v-click="2" class="h-full w-full" viewBox="0 0 96 248" aria-hidden="true" fill="none" stroke-width="2.5">
@@ -983,8 +979,8 @@ glowSeed: 130
     <path d="M0 124 H17 C44 124 48 93 85 93 H92" stroke="#10b981" />
     <path d="M0 124 H17 C44 124 48 155 85 155 H92" stroke="#0ea5e9" />
     <path d="M0 124 H17 C44 124 48 217 85 217 H92" stroke="#ec4899" />
-    <path d="M0 124 H17" stroke="#8b5cf6" />
-    <circle cx="17" cy="124" r="4" fill="#8b5cf6" />
+    <path d="M0 124 H17" stroke="var(--siemens-bright-petrol)" />
+    <circle cx="17" cy="124" r="4" fill="var(--siemens-bright-petrol)" />
     <circle cx="92" cy="31" r="3.5" fill="#f59e0b" />
     <circle cx="92" cy="93" r="3.5" fill="#10b981" />
     <circle cx="92" cy="155" r="3.5" fill="#0ea5e9" />
@@ -992,7 +988,7 @@ glowSeed: 130
   </svg>
 
   <div v-click="2" relative pl-3 grid grid-rows-4 h-full items-center>
-    <div absolute bottom-full left-3 mb-1 text-xs uppercase tracking-wide text-violet-300>What could improve?</div>
+    <div absolute bottom-full left-3 mb-1 text-xs uppercase tracking-wide text="white/70">What could improve?</div>
     <div flex items-center gap-3 text-amber-300>
       <span i-carbon:timer shrink-0 text-2xl />
       <span text-lg font-bold>Faster turnaround</span>
@@ -1002,7 +998,7 @@ glowSeed: 130
       <span text-lg font-bold>Stronger verification</span>
     </div>
     <div flex items-center gap-3 text-sky-300>
-      <span i-carbon:idea shrink-0 text-2xl />
+      <span i-carbon:template shrink-0 text-2xl />
       <span text-lg font-bold>More viable designs</span>
     </div>
     <div flex items-center gap-3 text-pink-300>
@@ -1012,7 +1008,7 @@ glowSeed: 130
   </div>
 </div>
 
-<PromptBubble v-click="3" label="Takeaway" color="violet" mt-6>
+<PromptBubble v-click="3" label="Takeaway" color="amber" mt-6>
 Set expectations for the work, not for how often people use AI.
 </PromptBubble>
 
@@ -1518,7 +1514,7 @@ We built teams where a few people defined the work and many implemented it. I tr
 layout: default
 class: px-12 py-9
 glowSeed: 130
-clicks: 3
+clicks: 5
 ---
 
 # What should I do next?
@@ -1584,13 +1580,13 @@ clicks: 3
       <text x="13" y="24" class="mars-caption">CURIOSITY · MARS TRAVERSE</text>
     </svg>
     <ol class="mars-waypoints">
-      <li><span>01</span><div><strong>Don’t wait for a map</strong><small>Start before you have all the answers.</small></div></li>
-      <li v-click="1"><span>02</span><div><strong>Pick a real problem</strong><small>Start with something you don’t know how to solve.</small></div></li>
-      <li v-click="2"><span>03</span><div><strong>Run a small experiment</strong><small>Use AI where it helps. Measure what actually happens.</small></div></li>
-      <li v-click="3"><span>04</span><div><strong>Explain what you learned</strong><small>What failed, what changed your mind, and what’s next?</small></div></li>
+      <li v-click="1"><span>01</span><div><strong>Don’t wait for a map</strong><small>Start before you have all the answers.</small></div></li>
+      <li v-click="2"><span>02</span><div><strong>Pick a real problem</strong><small>Start with something you don’t know how to solve.</small></div></li>
+      <li v-click="3"><span>03</span><div><strong>Run a small experiment</strong><small>Use AI where it helps. Measure what actually happens.</small></div></li>
+      <li v-click="4"><span>04</span><div><strong>Explain what you learned</strong><small>What failed, what changed your mind, and what’s next?</small></div></li>
     </ol>
   </div>
-  <div class="mars-quote" role="blockquote">“Don’t start with ‘give me time to experiment.’ Bring me a real problem, the smallest useful test, and what its result would help you decide. If it’s worth doing, I’ll help make room for it.”</div>
+  <div class="mars-quote" role="blockquote" mt-16 v-click="5">“Don’t start with <em>‘give me time to experiment.’</em> Bring me a real problem, the smallest useful test, and what its result would help you decide. If it’s worth doing, I’ll help make room for it.”</div>
 </div>
 
 <style>
