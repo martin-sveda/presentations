@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { onBeforeUnmount, onMounted, shallowRef, watch } from 'vue'
+import { useIsSlideActive, useNav } from '@slidev/client'
+import { onBeforeUnmount, shallowRef, watch } from 'vue'
 
 interface Ghost {
   id: number
@@ -34,11 +35,13 @@ const props = withDefaults(defineProps<{
   size: 44,
 })
 
+const active = useIsSlideActive()
+const { isPrintMode } = useNav()
 const root = shallowRef<HTMLElement | null>(null)
 const ghosts = shallowRef<Ghost[]>([])
 
 let nextId = 0
-let initialTimer: number | undefined
+let firstAppearanceAt: number | undefined
 let appearanceTimer: number | undefined
 let animationFrame: number | undefined
 let previousTime = 0
@@ -54,49 +57,61 @@ function randomBetween(min: number, max: number) {
   return min + Math.random() * (max - min)
 }
 
-function findSpawnPosition(size: number) {
-  const width = root.value?.clientWidth ?? 1280
-  const height = root.value?.clientHeight ?? 720
-  const topPadding = height > 200 ? 170 : 8
-  const maxX = Math.max(8, width - size - 8)
-  const maxY = Math.max(topPadding, height - size - 8)
-  const minimumDistance = size * 1.35
+function getBounds() {
+  const element = root.value
+  if (!element)
+    return
 
-  for (let attempt = 0; attempt < 30; attempt++) {
-    const x = randomBetween(8, maxX)
-    const y = randomBetween(topPadding, maxY)
-    const isSeparated = ghosts.value.every((ghost) => {
-      const dx = ghost.x - x
-      const dy = ghost.y - y
-      return Math.hypot(dx, dy) >= minimumDistance
-    })
+  const width = element.clientWidth
+  const height = element.clientHeight
+  if (width <= props.size || height <= props.size)
+    return
 
-    if (isSeparated)
-      return { x, y }
-  }
-
-  const columns = Math.max(1, Math.floor((width - 16) / (size * 1.5)))
-  const rows = Math.max(1, Math.ceil(maxCountOrGhostCount() / columns))
-  const index = ghosts.value.length
-  const column = index % columns
-  const row = Math.floor(index / columns) % rows
-
+  const bottom = height - props.size
   return {
-    x: 8 + column * ((width - size - 16) / columns),
-    y: topPadding + row * ((maxY - topPadding) / rows),
+    right: width - props.size,
+    bottom,
+    top: Math.min(height > 200 ? 170 : 8, bottom / 2),
   }
 }
 
-function maxCountOrGhostCount() {
-  return Math.max(props.maxCount, ghosts.value.length + 1)
+type GhostBounds = NonNullable<ReturnType<typeof getBounds>>
+
+function findSpawnPosition({ right, bottom, top }: GhostBounds) {
+  const horizontalPadding = Math.min(8, right / 4)
+  const bottomPadding = Math.min(8, (bottom - top) / 4)
+  const samplePosition = () => ({
+    x: randomBetween(horizontalPadding, right - horizontalPadding),
+    y: randomBetween(top, bottom - bottomPadding),
+  })
+  const distanceToNearestGhost = ({ x, y }: { x: number, y: number }) => {
+    let distance = Infinity
+    for (const ghost of ghosts.value)
+      distance = Math.min(distance, Math.hypot(ghost.x - x, ghost.y - y))
+    return distance
+  }
+  const minimumDistance = props.size * 1.35
+  let position = samplePosition()
+  let bestDistance = distanceToNearestGhost(position)
+
+  for (let attempt = 1; attempt < 30 && bestDistance < minimumDistance; attempt++) {
+    const candidate = samplePosition()
+    const distance = distanceToNearestGhost(candidate)
+    if (distance > bestDistance) {
+      position = candidate
+      bestDistance = distance
+    }
+  }
+
+  return position
 }
 
-function createGhost(index: number): Ghost {
+function createGhost(index: number, bounds: GhostBounds): Ghost {
   const size = props.size
   const angle = randomBetween(0, Math.PI * 2)
   const speed = props.movementSpeed * randomBetween(0.75, 1.25)
   const type = ghostTypes[index % ghostTypes.length]
-  const position = findSpawnPosition(size)
+  const position = findSpawnPosition(bounds)
 
   return {
     id: nextId++,
@@ -115,27 +130,25 @@ function createGhost(index: number): Ghost {
 }
 
 function stopTimers() {
-  if (initialTimer !== undefined)
-    window.clearTimeout(initialTimer)
   if (appearanceTimer !== undefined)
     window.clearInterval(appearanceTimer)
   if (animationFrame !== undefined)
     window.cancelAnimationFrame(animationFrame)
 
   appearanceTimer = undefined
-  initialTimer = undefined
+  firstAppearanceAt = undefined
   animationFrame = undefined
   previousTime = 0
 }
 
-function addGhost() {
+function addGhost(bounds = getBounds()) {
   const maxCount = Math.max(0, Math.floor(props.maxCount))
-  if (ghosts.value.length >= maxCount)
+  if (!bounds || ghosts.value.length >= maxCount)
     return
 
   ghosts.value = [
     ...ghosts.value,
-    createGhost(ghosts.value.length),
+    createGhost(ghosts.value.length, bounds),
   ]
 }
 
@@ -149,15 +162,28 @@ function retargetGhost(ghost: Ghost) {
 }
 
 function animate(time: number) {
+  animationFrame = window.requestAnimationFrame(animate)
+  const bounds = getBounds()
+  if (!bounds) {
+    previousTime = 0
+    return
+  }
+
+  if (firstAppearanceAt !== undefined && time >= firstAppearanceAt) {
+    firstAppearanceAt = undefined
+    beginAppearances(bounds)
+  }
+
+  if (!ghosts.value.length)
+    return
+
   if (!previousTime)
     previousTime = time
 
   const elapsedSeconds = Math.min((time - previousTime) / 1000, 0.05)
   previousTime = time
 
-  const width = root.value?.clientWidth ?? 1280
-  const height = root.value?.clientHeight ?? 720
-  const topPadding = height > 200 ? 170 : 8
+  const { right, bottom, top } = bounds
   const nextGhosts = ghosts.value.map((ghost) => {
     const copy = { ...ghost }
     const fadeInDuration = Math.max(0, props.fadeInDuration)
@@ -172,15 +198,15 @@ function animate(time: number) {
     copy.x += copy.dx * elapsedSeconds
     copy.y += copy.dy * elapsedSeconds
 
-    if (copy.x <= 0 || copy.x >= width - copy.size) {
-      copy.x = Math.max(0, Math.min(copy.x, width - copy.size))
+    if (copy.x <= 0 || copy.x >= right) {
+      copy.x = Math.max(0, Math.min(copy.x, right))
       copy.dx *= -1
       copy.direction = copy.dx >= 0 ? 'right' : 'left'
       copy.turnIn = randomBetween(0.8, 2.4)
     }
 
-    if (copy.y <= topPadding || copy.y >= height - copy.size) {
-      copy.y = Math.max(topPadding, Math.min(copy.y, height - copy.size))
+    if (copy.y <= top || copy.y >= bottom) {
+      copy.y = Math.max(top, Math.min(copy.y, bottom))
       copy.dy *= -1
       copy.turnIn = randomBetween(0.8, 2.4)
     }
@@ -189,45 +215,34 @@ function animate(time: number) {
   })
 
   ghosts.value = nextGhosts
-  animationFrame = window.requestAnimationFrame(animate)
+}
+
+function beginAppearances(bounds: GhostBounds) {
+  const initialCount = Math.max(0, Math.floor(props.initialCount))
+  const maxCount = Math.max(0, Math.floor(props.maxCount))
+  const startingCount = Math.min(Math.max(1, initialCount), maxCount)
+  for (let index = 0; index < startingCount; index++)
+    addGhost(bounds)
+
+  if (ghosts.value.length < maxCount && props.appearanceInterval > 0)
+    appearanceTimer = window.setInterval(() => addGhost(), Math.max(100, props.appearanceInterval))
 }
 
 function start() {
   stopTimers()
-
-  const initialCount = Math.max(0, Math.floor(props.initialCount))
-  const maxCount = Math.max(0, Math.floor(props.maxCount))
-  const startingCount = Math.min(initialCount, maxCount)
-
   ghosts.value = []
+  if (!root.value || !active.value || isPrintMode.value || props.maxCount < 1)
+    return
 
-  const beginAppearances = () => {
-    for (let index = 0; index < startingCount; index++)
-      ghosts.value = [...ghosts.value, createGhost(index)]
-
-    if (startingCount === 0)
-      addGhost()
-
-    if (ghosts.value.length < maxCount && props.appearanceInterval > 0) {
-      appearanceTimer = window.setInterval(
-        addGhost,
-        Math.max(100, props.appearanceInterval),
-      )
-    }
-  }
-
-  initialTimer = window.setTimeout(
-    beginAppearances,
-    Math.max(0, props.initialDelay),
-  )
-
+  firstAppearanceAt = performance.now() + Math.max(0, props.initialDelay)
   animationFrame = window.requestAnimationFrame(animate)
 }
 
-onMounted(start)
-
 watch(
   () => [
+    root.value,
+    active.value,
+    isPrintMode.value,
     props.initialCount,
     props.maxCount,
     props.initialDelay,
@@ -237,6 +252,7 @@ watch(
     props.size,
   ],
   start,
+  { flush: 'post' },
 )
 
 onBeforeUnmount(stopTimers)

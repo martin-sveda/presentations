@@ -33,8 +33,8 @@ const stages = computed(() => {
       tiles: Math.min(queues[index], 12),
       packets: Array.from({ length: passing }, (_, packet) => ({
         y: center - 2 + ((packet % 3) - 1) * Math.max(0, half(passing) - 5) * 0.6,
-        delay: `${-packet / passing * 0.8}s`,
-        restOffset: `${(packet + 0.5) / passing * 103}px`,
+        delay: `${-packet / passing * 2.4}s`,
+        restOffset: `${(packet + 0.8) / passing * 103}px`,
       })),
     }
   })
@@ -133,7 +133,7 @@ const connectors = computed(() => stages.value.slice(1).map((next, index) => {
 .flow-band { fill: #00ffb91c; transition: y 300ms, height 300ms; }
 .connector { fill: #00cccc08; stroke: #00cccc50; stroke-width: 1; transition: d 300ms; }
 .outlet { fill: none; stroke: var(--flow-petrol); stroke-width: 1.5; }
-.packet { fill: var(--flow-accent); animation: flow-packet 800ms linear infinite; animation-play-state: paused; }
+.packet { fill: var(--flow-accent); animation: flow-packet 2400ms linear infinite; animation-play-state: paused; }
 .moving .packet { animation-play-state: running; }
 .invisible { visibility: hidden; }
 .passing-label { fill: var(--flow-accent); font-size: 10px; text-anchor: middle; }

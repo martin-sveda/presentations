@@ -78,6 +78,13 @@ Run its model tests from this package directory:
 node --test scripts/bottleneck.test.mjs scripts/delivery-flow.test.mjs
 ```
 
+## Questions slide
+
+The ghosts start six seconds after entering the slide. Each visit picks new
+random starting positions below the top margin, spacing the ghosts apart when
+possible. The animation stops when you leave the slide and is omitted from PDF
+export.
+
 ## PDF export
 
 From the repository root:

@@ -48,7 +48,7 @@ hideWatermark: true
 My roles at Siemens:
 
 - Lead our Brno R&D office, with about 40 engineers working on industrial automation.
-- Manage FW delivery of the ET 200SP project - Siemens flagship product in industrial I/O automation.
+- Manage firmware delivery for the ET 200SP project — Siemens’ flagship industrial I/O product.
 - Help promote AI adoption in our organization.
 
 I drive technical work rather than write code day-to-day. I need to understand problems fast, turn messy inputs into clear plans, and make data-driven decisions.
@@ -71,15 +71,15 @@ glowSeed: 15
 
 <div mt-2 pr-4>
 
-- HARD real time requirements
-- Profinet industrial real-time bus
+- HARD real-time requirements
+- PROFINET industrial real-time bus
 - Complex features to support industrial automation
 
 Tech stack:
 - C/C++ in FW dev; Python and C# in test automation
 - CI/CD and HILs
 
-Typial learning curve in this complex environment is approx 1 year before a senior developer become really productive.
+The typical learning curve in this complex environment is approximately one year before a senior developer becomes really productive.
 
 </div>
 
@@ -109,7 +109,7 @@ class: py-10
 
 # 01 · The GOOD intentions
 
-The road to hell is always paved with the good intentions
+The road to hell is paved with good intentions
 
 ---
 layout: two-cols-header
@@ -131,7 +131,7 @@ glowSeed: 95
   </div>
   <div pt-1>
     <div font-bold>The boom of OpenAI ChatGPT</div>
-    <div text-sm opacity-70>First encounters of AI wonderland. Chat only sessions with Ctrl+C and Ctrl+V trials.</div>
+    <div text-sm opacity-70>First encounters with the AI wonderland: chat-only sessions involving Ctrl+C and Ctrl+V.</div>
   </div>
 </div>
 
@@ -144,7 +144,7 @@ glowSeed: 95
   </div>
   <div pt-1>
     <div font-bold>Management attention</div>
-    <div text-sm opacity-70>Sadly, it was more marketing then real results. But management started to be excited. AI is the future of development.</div>
+    <div text-sm opacity-70>Sadly, it was more marketing than real results. But management became excited. AI was seen as the future of development.</div>
   </div>
 </div>
 
@@ -156,8 +156,8 @@ glowSeed: 95
     <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
-    <div font-bold>High expectation were established</div>
-    <div text-sm opacity-70>Suddenly, performance improvements were set no matter what it really means. Performance was not measured before and now we want to increase it by XY %.</div>
+    <div font-bold>High expectations were established</div>
+    <div text-sm opacity-70>Suddenly, performance-improvement targets were established without a clear definition of what they meant. Performance was not measured before and now we want to increase it by XY %.</div>
   </div>
 </div>
 
@@ -169,8 +169,8 @@ glowSeed: 95
     <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
-    <div font-bold>AI hackathlons & AI weeks</div>
-    <div text-sm opacity-70>AI trainings, presentations and expectation were suddenly everywhere. But the results from first AI weeks were mostly disastrous.</div>
+    <div font-bold>AI hackathons & AI weeks</div>
+    <div text-sm opacity-70>AI training, presentations, and expectations were suddenly everywhere. But the results from the first AI weeks were mostly disastrous.</div>
   </div>
 </div>
 
@@ -187,11 +187,10 @@ glowSeed: 95
     <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
       <div i-carbon:repeat text-violet-300 />
     </div>
-    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div font-bold>AI remained the dominant narrative for management</div>
-    <div text-sm opacity-70>Performance improvements and savings were on everyone's lips on every occasion. It was all about riding the AI wave.</div>
+    <div text-sm opacity-70>Performance improvements and savings were discussed at every opportunity. It was all about riding the AI wave.</div>
   </div>
 </div>
 
@@ -219,19 +218,19 @@ When managers are off the leash
 <div mt-4 flex flex-col gap-0>
 
 
-<div v-click flex gap-4 relative pb-6>
+<div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
-      <div i-carbon:machine-learning-model text-pink-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
+      <div i-carbon:machine-learning-model text-violet-300 />
     </div>
     <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
-    <div>New models on ther block</div>
+    <div>New models on the block</div>
   </div>
 </div>
 
-<div v-click flex gap-4 relative pb-6>
+<div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
     <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid sky-500" bg="sky-800/20">
       <div i-carbon:terminal text-sky-300 />
@@ -244,18 +243,18 @@ When managers are off the leash
 </div>
 
 
-<div v-click flex gap-4 relative pb-6>
+<div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
     <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid amber-500" bg="amber-800/20">
       <div i-carbon:magic-wand text-amber-300 />
     </div>
   </div>
   <div pt-1>
-    <div>We, managers, started to do magic things we had no time before</div>
+    <div>As managers, we started doing impressive things we previously had no time for.</div>
   </div>
 </div>
 
-<div v-click flex gap-4 relative pb-6>
+<div v-click flex gap-4 relative pb-5>
   <div flex flex-col items-center>
     <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
       <div i-carbon:screen text-emerald-300 />
@@ -267,10 +266,10 @@ When managers are off the leash
 </div>
 
 
-<div v-click flex gap-4 relative pb-6>
+<div v-click flex gap-4 relative pb-4>
   <div flex flex-col items-center>
-    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
-      <div i-carbon:chat text-violet-300 />
+    <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid pink-500" bg="pink-800/20">
+      <div i-carbon:chat text-pink-300 />
     </div>
   </div>
   <div pt-1>
@@ -279,6 +278,17 @@ When managers are off the leash
   </div>
 </div>
 
+<!--
+  <div v-click rounded-lg overflow-hidden mt-0 style="border:2px solid var(--status-bad);background:rgba(198,40,59,.2)">
+    <div px-4 py-2 flex items-center style="background:rgba(198,40,59,.2)">
+      <div i-carbon:document text-xl mr-2 style="color:var(--status-bad)" />
+      <span font-bold>But the response was...</span>
+    </div>
+    <div px-2 py-3 text-sm>
+      These are scripts, applications, and management tasks. Not an embedded software with hard real-time requirements. Your examples do not prove that this will help us.
+    </div>
+  </div>
+-->
 
 </div>
 
@@ -320,11 +330,10 @@ glowSeed: 140
   <div pt-1>
     We answered a question about relevance with an <b>**ABSURD**</b> demonstration of capability
     <div text-sm opacity-70>
-
-- Run whole of our code in virtual environment? Overnight!
+ 
+- Run our entire codebase in a virtual environment? Overnight!
 - Rewrite our TCP/IP stack from C to Rust? Overnight. This is fun!
-- Fixing a bug the team is investigating the whole week? Look, I found it and fix it for you. Overnight! 
-
+- Fix a bug the team has been investigating for a week? Look, I found it and fixed it for you. Overnight!
 </div>
   </div>
 </div>
@@ -372,11 +381,10 @@ glowSeed: 175
     <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid sky-500" bg="sky-800/20">
       <div i-carbon:roadmap text-sky-300 />
     </div>
-    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
-    <div font-bold>The ultimate question that was in front of</div>
-    <div text-sm opacity-70>How shall we move from individual excitement to useful change in an engineering team?</div>
+    <div font-bold>The ultimate question we faced</div>
+    <div text-sm opacity-70>How should we move from individual excitement to useful change in an engineering team?</div>
   </div>
 </div>
 
@@ -426,6 +434,7 @@ Impressive examples were not enough. We needed to help people learn to work with
     <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid sky-500" bg="sky-800/20">
       <div i-carbon:data-structured text-sky-300 />
     </div>
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div font-bold>Context Engineering</div>
@@ -439,6 +448,7 @@ Impressive examples were not enough. We needed to help people learn to work with
     <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
       <div i-carbon:tool-kit text-emerald-300 />
     </div>
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div font-bold>Agent Enablement</div>
@@ -452,6 +462,7 @@ Impressive examples were not enough. We needed to help people learn to work with
     <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid amber-500" bg="amber-800/20">
       <div i-carbon:user-role text-amber-300 />
     </div>
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div font-bold>Autonomy Judgment</div>
@@ -471,6 +482,7 @@ Impressive examples were not enough. We needed to help people learn to work with
     <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid emerald-500" bg="emerald-800/20">
       <div i-carbon:list-checked text-emerald-300 />
     </div>
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div font-bold>Verification & Evals</div>
@@ -484,6 +496,7 @@ Impressive examples were not enough. We needed to help people learn to work with
     <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
       <div i-carbon:flow text-violet-300 />
     </div>
+    <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
     <div font-bold>Orchestration</div>
@@ -507,10 +520,10 @@ Impressive examples were not enough. We needed to help people learn to work with
   <div v-click rounded-lg overflow-hidden mt-4 style="border:2px solid var(--status-bad);background:rgba(198,40,59,.2)">
     <div px-4 py-2 flex items-center style="background:rgba(198,40,59,.2)">
       <div i-carbon:document text-xl mr-2 style="color:var(--status-bad)" />
-      <span font-bold>We made this list "Competence Expectations"</span>
+      <span font-bold>We named the skills. We hadn’t connected them to the work.</span>
     </div>
     <div px-4 py-3 text-sm>
-      But it did not work neither.
+      Our competence model left one question unanswered: <em>Which task on my desk would actually benefit from AI?</em>
     </div>
   </div>
 
@@ -564,18 +577,18 @@ Learning is supported practice on real work, not just access to courses.
         </div>
         <div flex items-center gap-2>
           <div i-carbon:checkmark-outline style="color:var(--status-good)" />
-          <span>The supprt needed</span>
+          <span>The support needed</span>
         </div>
       </div>
     </div>
     <div
-      v-click="2"
-      border="2 solid sky-500" bg="sky-800/20"
+      v-click="3"
+      border="2 solid pink-500" bg="pink-800/20"
       rounded-lg overflow-hidden transition-all duration-500
       :class="$clicks === 5 ? 'opacity-40' : ''"
       mt-10
     >
-      <div bg="sky-800/20" px-4 py-3 flex items-center>
+      <div bg="pink-800/20" px-4 py-3 flex items-center>
         <div i-carbon:3rd-party-connected text-3xl mr-3 />
         <span font-bold>Connect responsibilities</span>
       </div>
@@ -595,7 +608,7 @@ Learning is supported practice on real work, not just access to courses.
       </div>
     </div>
     <div
-      v-click="3"
+      v-click="2"
       border="2 solid sky-500" bg="sky-800/20"
       rounded-lg overflow-hidden transition-all duration-500
       :class="$clicks === 5 ? 'opacity-40' : ''"
@@ -669,7 +682,7 @@ How do we make useful experience available beyond the person who discovered it?
     <div w-px flex-1 bg="white/10" />
   </div>
   <div pt-1>
-    <div>Present AI ideas and approaches (don't focus on result)</div>
+    <div>Present AI ideas and approaches (don't focus on the result)</div>
   </div>
 </div>
 
@@ -921,7 +934,7 @@ How can people see what to improve in the way they work with AI?
      <ZoomImage src="coachee-3.png" rounded-lg border="2 solid white/10" shadow-lg max-w-full h-auto/>
   </div>
   <div flex flex-col items-center>
-     <ZoomImage src="coachee-4.png" rounded-lg border="2 solid white/10" shadow-lg max-w-full h-auto/>
+     <ZoomImage src="coachee-5.jpeg" rounded-lg border="2 solid white/10" shadow-lg max-w-full h-auto/>
   </div>
 </div>
 
@@ -1381,6 +1394,57 @@ I still need enough understanding to recognize architectural consequences and ch
 Engineering judgement, review and verification remain my responsibility.
 -->
 
+
+---
+layout: default
+class: px-12 py-9
+glowSeed: 130
+clicks: 2
+---
+
+# Don’t outsource the reading
+
+<div class="mt-7 border-l-3 border-pink-300 pl-4">
+  <div class="text-2xl font-semibold">AI gave us more output. It didn’t give us more <span class="text-pink-300">brain tokens.</span></div>
+  <div class="mt-2 text-base text-white/70">Each of us has one more thing to share. The team gets everyone’s extra reading.</div>
+</div>
+
+<div class="mt-7 grid grid-cols-2 gap-4">
+  <div v-click="1" class="rounded-xl border border-white/10 bg-white/10 p-5">
+    <div class="text-xs uppercase tracking-wide text-white/70"><span class="mr-2 font-mono text-amber-300">01</span> Before you share</div>
+    <div class="my-3 text-xl font-semibold">Is it worth their time?</div>
+    <div class="text-base leading-relaxed text-white/80">Read it yourself. Who needs it now, and what would it help them do?</div>
+    <div class="mt-4 border-t border-white/10 pt-3 text-sm font-semibold text-amber-200">No clear benefit? Keep it for later.</div>
+  </div>
+  <div v-click="2" class="rounded-xl border border-emerald-300/30 bg-emerald-300/10 p-5">
+    <div class="text-xs uppercase tracking-wide text-white/70"><span class="mr-2 font-mono text-emerald-300">02</span> When you share</div>
+    <div class="my-3 text-xl font-semibold">Is the point clear at a glance?</div>
+    <div class="text-base leading-relaxed text-white/80">Lead with the conclusion and why it matters. Make the ask explicit, even if it’s “no action needed.”</div>
+    <div class="mt-4 border-t border-white/10 pt-3 text-sm font-semibold text-emerald-200">Link the details. Don’t bury the point.</div>
+  </div>
+</div>
+
+<div v-click="2" class="mt-6 text-center text-xl font-semibold" style="color: var(--siemens-bright-green)">
+  Do the deep work. Don’t make everyone else dig for the point.
+</div>
+
+<!--
+We meant well. We had ideas, generated code, and ran deep investigations.
+We wanted to show the team what we’d found. Even the boss can produce slop:
+I sent a startup analysis I was proud of and expected applause.
+
+Each of us saw one thing worth sharing. Everyone else got another thing
+to read while trying to finish their own work.
+
+[click] An idea can be good and still not be useful to this team right now.
+If I can’t say who needs it or what it helps them do, I can keep it for later.
+
+[click] When it is worth sharing, don’t make people dig to find out
+what you found, why it matters, or what you need from them. A long analysis
+can be valuable. Just don’t make reading it the price of getting the point.
+-->
+
+
 ---
 layout: default
 class: px-12 py-9
@@ -1709,19 +1773,6 @@ hideWatermark: true
     </div>
     <div mt-4 text-lg opacity-70>Questions?</div>
   </div>
-  <!--
-  <div text-sm text="white/70" text-right flex flex-col gap-3 mt-3>
-    <div>
-      Martin Sveda
-    </div>
-    <div>
-      Slides built on top of <a href="https://sli.dev"><div inline-block mr-1 translate-y-0.8 i-logos:slidev />sli.dev</a>
-    </div>
-    <div opacity-50 max-w-100>
-      Internal use only — bug/PBI numbers and codenames kept for authenticity, names of colleagues replaced with role descriptions
-    </div>
-  </div>
-  -->
 </div>
 
 ---
