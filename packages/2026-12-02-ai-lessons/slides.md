@@ -42,7 +42,7 @@ hideWatermark: true
 <div flex items-center gap-16 justify-center>
   <ZoomImage src="/msveda.jpg" w-40 h-40 rounded-full object-cover />
   <div flex flex-col gap-2>
-    <span font-semibold text-3xl>Martin Sveda</span>
+    <span font-semibold text-3xl>Martin Švéda</span>
     <span text-lg opacity-70>Engineering Manager — Industrial I/O Firmware</span>
     <div text-sm opacity-60 mt-4 max-w-140>
 My roles at Siemens:
@@ -321,14 +321,14 @@ glowSeed: 140
 </PromptBubble>
 
 
-<div flex gap-4 relative pt-15 pb-5>
+<div flex gap-4 relative pt-15 pb-5 v-click>
   <div flex flex-col items-center>
     <div w-9 h-9 rounded-full flex items-center justify-center shrink-0 border="2 solid violet-500" bg="violet-800/20">
       <div i-carbon:chat text-violet-300 />
     </div>
   </div>
   <div pt-1>
-    We answered a question about relevance with an <b>**ABSURD**</b> demonstration of capability
+    We answered a question about relevance with an <b text-pink-300>**ABSURD**</b> demonstration of capability
     <div text-sm opacity-70>
  
 - Run our entire codebase in a virtual environment? Overnight!
@@ -974,14 +974,14 @@ glowSeed: 130
     </div>
   </div>
 
-  <svg v-click="1" class="h-full w-full" viewBox="0 0 72 248" aria-hidden="true" fill="none" stroke-width="2.5">
+  <svg v-click="2" class="h-full w-full" viewBox="0 0 72 248" aria-hidden="true" fill="none" stroke-width="2.5">
     <path d="M4 62 H17 C41 62 37 124 65 124 H72" stroke="#0ea5e9" />
     <path d="M4 186 H17 C41 186 37 124 65 124 H72" stroke="#f59e0b" />
     <circle cx="4" cy="62" r="3.5" fill="#0ea5e9" />
     <circle cx="4" cy="186" r="3.5" fill="#f59e0b" />
   </svg>
 
-  <div v-click="1" rounded-2xl px-3 py-6 text-center style="border:1px solid var(--siemens-bright-petrol);background:linear-gradient(to bottom right,rgba(0,113,111,.2),black);box-shadow:0 0 34px rgba(0,204,204,.3)">
+  <div v-click="2" rounded-2xl px-3 py-6 text-center style="border:1px solid var(--siemens-bright-petrol);background:linear-gradient(to bottom right,rgba(0,113,111,.2),black);box-shadow:0 0 34px rgba(0,204,204,.3)">
     <div i-carbon:user-role mx-auto text-3xl style="color:var(--siemens-bright-petrol)" />
     <div mt-2 text-2xl leading-tight font-bold>Project managers</div>
     <div mt-2 text-sm style="color:var(--siemens-bright-petrol)">Pick the right work.<br />Set expectations with the team.</div>
@@ -1000,7 +1000,7 @@ glowSeed: 130
     <circle cx="92" cy="217" r="3.5" fill="#ec4899" />
   </svg>
 
-  <div v-click="2" relative pl-3 grid grid-rows-4 h-full items-center>
+  <div v-click="1" relative pl-3 grid grid-rows-4 h-full items-center>
     <div absolute bottom-full left-3 mb-1 text-xs uppercase tracking-wide text="white/70">What could improve?</div>
     <div flex items-center gap-3 text-amber-300>
       <span i-carbon:timer shrink-0 text-2xl />
@@ -1061,7 +1061,7 @@ class: py-10
 
 # 03 · Personal lessons
 
-What your managers will (probably) never tell you
+What I realized along the way
 
 
 
@@ -1580,7 +1580,7 @@ We built teams where a few people defined the work and many implemented it. I tr
 layout: default
 class: px-12 py-9
 glowSeed: 130
-clicks: 5
+clicks: 4
 ---
 
 # What should I do next?
@@ -1646,13 +1646,13 @@ clicks: 5
       <text x="13" y="24" class="mars-caption">CURIOSITY · MARS TRAVERSE</text>
     </svg>
     <ol class="mars-waypoints">
-      <li v-click="1"><span>01</span><div><strong>Don’t wait for a map</strong><small>Start before you have all the answers.</small></div></li>
-      <li v-click="2"><span>02</span><div><strong>Pick a real problem</strong><small>Start with something you don’t know how to solve.</small></div></li>
-      <li v-click="3"><span>03</span><div><strong>Run a small experiment</strong><small>Use AI where it helps. Measure what actually happens.</small></div></li>
-      <li v-click="4"><span>04</span><div><strong>Explain what you learned</strong><small>What failed, what changed your mind, and what’s next?</small></div></li>
+      <li><span>01</span><div><strong>Don’t wait for a map</strong><small>Start before you have all the answers.</small></div></li>
+      <li v-click="1"><span>02</span><div><strong>Pick a real problem</strong><small>Start with something you don’t know how to solve.</small></div></li>
+      <li v-click="2"><span>03</span><div><strong>Run a small experiment</strong><small>Use AI where it helps. Measure what actually happens.</small></div></li>
+      <li v-click="3"><span>04</span><div><strong>Explain what you learned</strong><small>What failed, what changed your mind, and what’s next?</small></div></li>
     </ol>
   </div>
-  <div class="mars-quote" role="blockquote" mt-16 v-click="5">“Don’t start with <em>‘give me time to experiment.’</em> Bring me a real problem, the smallest useful test, and what its result would help you decide. If it’s worth doing, I’ll help make room for it.”</div>
+  <div class="mars-quote" role="blockquote" mt-16 v-click="4">“Don’t start with <em>‘give me time to experiment.’</em> Bring me a real problem, the smallest useful test, and what its result would help you decide. If it’s worth doing, I’ll help make room for it.”</div>
 </div>
 
 <style>

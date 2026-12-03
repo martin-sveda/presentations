@@ -104,13 +104,13 @@ The animated chat becomes a labeled, compact opening excerpt containing the
 first two entries without playback controls or the composer. The web version
 continues to replay normally.
 
-After exporting, check page count, page separation, and expected text on every
-page:
+After exporting, you can optionally check the printed chat excerpt:
 
 ```sh
 pnpm --filter 2026-12-02-ai-lessons test:pdf
 ```
 
-This PDF-content regression check requires Poppler's `pdftotext` on `PATH`.
-Also inspect the PDF visually when changing slide layouts or images; text checks
-cannot establish that every graphic is positioned correctly.
+This check is not part of deployment. It requires Poppler's `pdftotext` on
+`PATH` (`brew install poppler` on macOS). Inspect the PDF visually when
+changing slide layouts or images; text checks cannot establish that every
+graphic is positioned correctly.

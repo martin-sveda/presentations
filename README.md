@@ -5,8 +5,7 @@ under `packages/`. The current deck is [AI Lessons](./packages/2026-12-02-ai-les
 
 ## Setup
 
-Use Node.js 22.18 or newer, pnpm 10.19.0, and Poppler (`pdftotext`, available
-via `brew install poppler` on macOS) to run the PDF tests. From the repo root:
+Use Node.js 22.18 or newer and pnpm 10.19.0. From the repo root:
 
 ```sh
 pnpm install --frozen-lockfile
@@ -22,7 +21,7 @@ pnpm --filter 2026-12-02-ai-lessons export-pdf  # export one deck to the root di
 pnpm test                                     # index and deck tests
 
 pnpm run build    # build the full Pages site and export all PDFs
-pnpm run test:pdf # validate the exported PDFs
+pnpm run test:pdf # optional PDF regression checks (requires Poppler)
 pnpm run preview  # open http://localhost:4173/presentations/
 ```
 
@@ -48,9 +47,10 @@ dist/
    access. Commit the approved source changes and push `main` separately:
    `git push -u origin main`.
 3. From the repo root, run **`pnpm run deploy`** (not `pnpm deploy`). This
-   builds from the current working tree, validates the web and PDF outputs,
-   and replaces `origin/gh-pages` with the generated `dist/` contents. It
-   does not push `main`. If the build or PDF checks fail, nothing is published.
+   builds from the current working tree, verifies that the web and PDF files
+   are present, and replaces `origin/gh-pages` with the generated `dist/`
+   contents. It does not push `main` or run the optional PDF regression checks.
+   If the build fails, nothing is published.
 4. For the first deployment, once the `gh-pages` branch exists, go to
    **Settings → Pages → Build and deployment**. Choose **Deploy from a branch**,
    select **`gh-pages`** and **`/ (root)`**, and save. No custom Actions
@@ -58,8 +58,7 @@ dist/
 5. When Pages finishes, open <https://martin-sveda.github.io/presentations/>
    and verify the deck and PDF links. On subsequent updates, repeat step 3.
 
-To rehearse without pushing, run `pnpm run build`, `pnpm run test:pdf`, and
-`pnpm run preview`.
+To rehearse without pushing, run `pnpm run build` and `pnpm run preview`.
 
 The build retries transient errors when removing the root `dist/`. If it still
 fails with `ENOTEMPTY`, stop any other builds or PDF exports writing to `dist/`

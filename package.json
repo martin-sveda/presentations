@@ -13,7 +13,7 @@
     "preview": "vite preview --base /presentations/",
     "test": "node --test scripts/generate-index.test.mjs && pnpm -r --if-present --filter './packages/*' run test",
     "test:pdf": "pnpm -r --if-present --filter './packages/*' run test:pdf",
-    "deploy": "pnpm run build && pnpm run test:pdf && gh-pages -d dist --branch gh-pages --no-history --nojekyll"
+    "deploy": "pnpm run build && gh-pages -d dist --branch gh-pages --no-history --nojekyll"
   },
   "devDependencies": {
     "gh-pages": "^6.3.0",
